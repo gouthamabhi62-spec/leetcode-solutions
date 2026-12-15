@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:58:52.290Z",
+  "updatedAt": "2026-12-15T16:59:04.816Z",
   "problems": [
     {
       "frontendId": "209",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
           "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
           "lastSyncedAt": "2026-12-15T16:40:25.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "leetcode-solutions/0633-sum-of-square-numbers/",
+      "readmePath": "leetcode-solutions/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0633-sum-of-square-numbers.java",
+          "path": "leetcode-solutions/0633-sum-of-square-numbers/0633-sum-of-square-numbers.java",
+          "sha": "aae02002ff3c90c65f9a0d63968ccc003fc1573f",
+          "lastSyncedAt": "2026-12-15T16:59:04.816Z"
         }
       ]
     },
