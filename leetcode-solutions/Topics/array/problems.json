@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:04:15.207Z",
+  "updatedAt": "2026-12-15T17:04:46.732Z",
   "problems": [
     {
       "frontendId": "1",
@@ -444,6 +444,26 @@
           "path": "leetcode-solutions/0169-majority-element/0169-majority-element.java",
           "sha": "adf1ce8b9d596bb2fd4947be96e80ff66bc89ee9",
           "lastSyncedAt": "2026-12-15T17:00:20.420Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "leetcode-solutions/0204-count-primes/",
+      "readmePath": "leetcode-solutions/0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0204-count-primes.java",
+          "path": "leetcode-solutions/0204-count-primes/0204-count-primes.java",
+          "sha": "d451cb5f8733c68946510f541499579a5a447766",
+          "lastSyncedAt": "2026-12-15T17:04:46.732Z"
         }
       ]
     },
