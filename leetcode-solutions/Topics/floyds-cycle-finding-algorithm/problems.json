@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "floyds-cycle-finding-algorithm",
+    "name": "Floyd's Cycle Finding Algorithm",
+    "tagId": "122033"
+  },
+  "updatedAt": "2026-12-15T16:57:36.776Z",
+  "problems": [
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "leetcode-solutions/0141-linked-list-cycle/",
+      "readmePath": "leetcode-solutions/0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0141-linked-list-cycle.java",
+          "path": "leetcode-solutions/0141-linked-list-cycle/0141-linked-list-cycle.java",
+          "sha": "a8bc3298546bc77792e33b17a51eb4ea8df87ed8",
+          "lastSyncedAt": "2026-12-15T16:57:36.776Z"
+        }
+      ]
+    }
+  ]
+}
