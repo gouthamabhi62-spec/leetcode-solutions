@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:50:46.920Z",
+  "updatedAt": "2026-12-15T16:51:07.441Z",
   "problems": [
     {
       "frontendId": "89",
@@ -324,6 +324,26 @@
           "path": "leetcode-solutions/3870-count-commas-in-range/3870-count-commas-in-range.java",
           "sha": "4bca63d6e5d9b21971bf8d89157fbc75550e3ccb",
           "lastSyncedAt": "2026-12-15T16:48:10.868Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3959",
+      "title": "Check Good Integer",
+      "slug": "check-good-integer",
+      "problemName": "3959-check-good-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-good-integer/",
+      "folderPath": "leetcode-solutions/3959-check-good-integer/",
+      "readmePath": "leetcode-solutions/3959-check-good-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3959-check-good-integer.java",
+          "path": "leetcode-solutions/3959-check-good-integer/3959-check-good-integer.java",
+          "sha": "4e54528f284678e28551b018228eed5b7d126c4c",
+          "lastSyncedAt": "2026-12-15T16:51:07.441Z"
         }
       ]
     }
