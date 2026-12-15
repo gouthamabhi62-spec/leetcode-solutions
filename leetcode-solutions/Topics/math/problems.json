@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:19:42.121Z",
+  "updatedAt": "2026-12-15T17:20:16.973Z",
   "problems": [
     {
       "frontendId": "7",
@@ -963,7 +963,7 @@
           "filename": "3870-count-commas-in-range.java",
           "path": "leetcode-solutions/3870-count-commas-in-range/3870-count-commas-in-range.java",
           "sha": "4bca63d6e5d9b21971bf8d89157fbc75550e3ccb",
-          "lastSyncedAt": "2026-12-15T16:48:10.868Z"
+          "lastSyncedAt": "2026-12-15T17:20:16.973Z"
         }
       ]
     },
