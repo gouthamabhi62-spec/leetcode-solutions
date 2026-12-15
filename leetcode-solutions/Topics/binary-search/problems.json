@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:02:58.352Z",
+  "updatedAt": "2026-12-15T17:03:13.102Z",
   "problems": [
     {
       "frontendId": "167",
@@ -104,6 +104,26 @@
           "path": "leetcode-solutions/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "06970cfd171bb7252ee622126f833460f26a4ce7",
           "lastSyncedAt": "2026-12-15T16:59:37.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "leetcode-solutions/0367-valid-perfect-square/",
+      "readmePath": "leetcode-solutions/0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0367-valid-perfect-square.java",
+          "path": "leetcode-solutions/0367-valid-perfect-square/0367-valid-perfect-square.java",
+          "sha": "d62ca3074bc37ee79aa0043369432844bf729efa",
+          "lastSyncedAt": "2026-12-15T17:03:13.102Z"
         }
       ]
     },
