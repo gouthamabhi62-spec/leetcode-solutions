@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:58:04.127Z",
+  "updatedAt": "2026-12-15T17:00:52.392Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "a11b9b3a8457577339f7bfd6a8fa762a4c45a63d",
           "lastSyncedAt": "2026-12-15T16:41:17.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "leetcode-solutions/0014-longest-common-prefix/",
+      "readmePath": "leetcode-solutions/0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0014-longest-common-prefix.java",
+          "path": "leetcode-solutions/0014-longest-common-prefix/0014-longest-common-prefix.java",
+          "sha": "89aa1e02031ea7ecbb7dc07d77f95c7b8766f2f0",
+          "lastSyncedAt": "2026-12-15T17:00:52.392Z"
         }
       ]
     },
