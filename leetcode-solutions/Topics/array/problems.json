@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:18:58.024Z",
+  "updatedAt": "2026-12-15T17:19:16.957Z",
   "problems": [
     {
       "frontendId": "1",
@@ -923,7 +923,7 @@
           "filename": "0812-largest-triangle-area.java",
           "path": "leetcode-solutions/0812-largest-triangle-area/0812-largest-triangle-area.java",
           "sha": "6070bd2abfe3dd60e6055d81eab6fcb21325d04b",
-          "lastSyncedAt": "2026-12-15T16:46:37.200Z"
+          "lastSyncedAt": "2026-12-15T17:19:16.957Z"
         }
       ]
     },
