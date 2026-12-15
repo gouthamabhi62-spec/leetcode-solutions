@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-15T17:06:34.630Z",
+  "updatedAt": "2026-12-15T17:06:45.508Z",
   "problems": [
     {
       "frontendId": "50",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
           "sha": "9624bfe67b61340c0ce159fafbfcfc1e42fb688b",
           "lastSyncedAt": "2026-12-15T17:06:08.432Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "leetcode-solutions/0326-power-of-three/",
+      "readmePath": "leetcode-solutions/0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0326-power-of-three.cpp",
+          "path": "leetcode-solutions/0326-power-of-three/0326-power-of-three.cpp",
+          "sha": "4ea176299719b08cf286da680bca1fa0be5740cf",
+          "lastSyncedAt": "2026-12-15T17:06:45.508Z"
         }
       ]
     },
