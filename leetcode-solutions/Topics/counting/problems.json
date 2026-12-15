@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-15T16:37:42.389Z",
+  "updatedAt": "2026-12-15T16:38:14.263Z",
   "problems": [
     {
       "frontendId": "3005",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/3005-count-elements-with-maximum-frequency/3005-count-elements-with-maximum-frequency.java",
           "sha": "b2984cadf5a11ba91dcf273049647802a7ae5d9b",
           "lastSyncedAt": "2026-12-15T16:37:42.389Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3046",
+      "title": "Split the Array",
+      "slug": "split-the-array",
+      "problemName": "3046-split-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-the-array/",
+      "folderPath": "leetcode-solutions/3046-split-the-array/",
+      "readmePath": "leetcode-solutions/3046-split-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3046-split-the-array.java",
+          "path": "leetcode-solutions/3046-split-the-array/3046-split-the-array.java",
+          "sha": "74d919416003d1769c1b86abcf9d3e7f7a2baebd",
+          "lastSyncedAt": "2026-12-15T16:38:14.263Z"
         }
       ]
     }
