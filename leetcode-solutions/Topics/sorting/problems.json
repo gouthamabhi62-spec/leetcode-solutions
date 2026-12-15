@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T17:07:12.581Z",
+  "updatedAt": "2026-12-15T17:09:19.180Z",
   "problems": [
     {
       "frontendId": "164",
@@ -144,6 +144,26 @@
           "path": "leetcode-solutions/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "06970cfd171bb7252ee622126f833460f26a4ce7",
           "lastSyncedAt": "2026-12-15T16:59:37.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "506",
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "problemName": "0506-relative-ranks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+      "folderPath": "leetcode-solutions/0506-relative-ranks/",
+      "readmePath": "leetcode-solutions/0506-relative-ranks/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0506-relative-ranks.java",
+          "path": "leetcode-solutions/0506-relative-ranks/0506-relative-ranks.java",
+          "sha": "7c4db928002b8277410198d70d61fdf124dad638",
+          "lastSyncedAt": "2026-12-15T17:09:19.180Z"
         }
       ]
     },
