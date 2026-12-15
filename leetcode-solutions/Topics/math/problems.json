@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:37:56.516Z",
+  "updatedAt": "2026-12-15T16:40:54.135Z",
   "problems": [
+    {
+      "frontendId": "670",
+      "title": "Maximum Swap",
+      "slug": "maximum-swap",
+      "problemName": "0670-maximum-swap",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-swap/",
+      "folderPath": "leetcode-solutions/0670-maximum-swap/",
+      "readmePath": "leetcode-solutions/0670-maximum-swap/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0670-maximum-swap.java",
+          "path": "leetcode-solutions/0670-maximum-swap/0670-maximum-swap.java",
+          "sha": "b1077d057d9e58fb586598fb2871803975993d1b",
+          "lastSyncedAt": "2026-12-15T16:40:54.135Z"
+        }
+      ]
+    },
     {
       "frontendId": "3024",
       "title": "Type of Triangle",
