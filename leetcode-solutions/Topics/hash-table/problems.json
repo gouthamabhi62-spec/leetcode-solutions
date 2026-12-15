@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T16:43:53.629Z",
+  "updatedAt": "2026-12-15T16:44:18.044Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "leetcode-solutions/3046-split-the-array/3046-split-the-array.java",
           "sha": "74d919416003d1769c1b86abcf9d3e7f7a2baebd",
           "lastSyncedAt": "2026-12-15T16:38:14.263Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3295",
+      "title": "Report Spam Message",
+      "slug": "report-spam-message",
+      "problemName": "3295-report-spam-message",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/report-spam-message/",
+      "folderPath": "leetcode-solutions/3295-report-spam-message/",
+      "readmePath": "leetcode-solutions/3295-report-spam-message/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3295-report-spam-message.java",
+          "path": "leetcode-solutions/3295-report-spam-message/3295-report-spam-message.java",
+          "sha": "d203e0e2f0982e76ff258255b98b92d33d261d92",
+          "lastSyncedAt": "2026-12-15T16:44:18.044Z"
         }
       ]
     }
