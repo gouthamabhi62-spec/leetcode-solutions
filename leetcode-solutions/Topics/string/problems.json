@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:52:41.163Z",
+  "updatedAt": "2026-12-15T16:53:36.626Z",
   "problems": [
     {
       "frontendId": "5",
@@ -244,6 +244,26 @@
           "path": "leetcode-solutions/1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "904b1bd31d82bb0ca1b40523189109fb243527f3",
           "lastSyncedAt": "2026-12-15T16:36:47.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1876",
+      "title": "Substrings of Size Three with Distinct Characters",
+      "slug": "substrings-of-size-three-with-distinct-characters",
+      "problemName": "1876-substrings-of-size-three-with-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/",
+      "folderPath": "leetcode-solutions/1876-substrings-of-size-three-with-distinct-characters/",
+      "readmePath": "leetcode-solutions/1876-substrings-of-size-three-with-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1876-substrings-of-size-three-with-distinct-characters.java",
+          "path": "leetcode-solutions/1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
+          "sha": "a851a2ef9977063e6944f795151fd4700ec02e0e",
+          "lastSyncedAt": "2026-12-15T16:53:36.626Z"
         }
       ]
     },
