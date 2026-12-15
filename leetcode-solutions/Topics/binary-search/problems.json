@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:38:37.498Z",
+  "updatedAt": "2026-12-15T16:40:25.121Z",
   "problems": [
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "leetcode-solutions/0300-longest-increasing-subsequence/",
+      "readmePath": "leetcode-solutions/0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0300-longest-increasing-subsequence.java",
+          "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
+          "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
+          "lastSyncedAt": "2026-12-15T16:40:25.121Z"
+        }
+      ]
+    },
     {
       "frontendId": "744",
       "title": "Find Smallest Letter Greater Than Target",
