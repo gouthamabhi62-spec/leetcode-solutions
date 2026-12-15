@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-15T16:48:31.615Z",
+  "updatedAt": "2026-12-15T16:51:07.441Z",
   "problems": [
     {
       "frontendId": "2974",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.java",
           "sha": "29c589c913031fde650c05bfea11f923e3c613ff",
           "lastSyncedAt": "2026-12-15T16:48:31.615Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3959",
+      "title": "Check Good Integer",
+      "slug": "check-good-integer",
+      "problemName": "3959-check-good-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-good-integer/",
+      "folderPath": "leetcode-solutions/3959-check-good-integer/",
+      "readmePath": "leetcode-solutions/3959-check-good-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3959-check-good-integer.java",
+          "path": "leetcode-solutions/3959-check-good-integer/3959-check-good-integer.java",
+          "sha": "4e54528f284678e28551b018228eed5b7d126c4c",
+          "lastSyncedAt": "2026-12-15T16:51:07.441Z"
         }
       ]
     }
