@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-15T16:56:54.875Z",
+  "updatedAt": "2026-12-15T16:57:09.769Z",
   "problems": [
     {
       "frontendId": "32",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0032-longest-valid-parentheses/0032-longest-valid-parentheses.java",
           "sha": "ed953a62dca304bff530a0d31b80d79e3ef9f541",
           "lastSyncedAt": "2026-12-15T16:43:25.954Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "problemName": "0094-binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+      "folderPath": "leetcode-solutions/0094-binary-tree-inorder-traversal/",
+      "readmePath": "leetcode-solutions/0094-binary-tree-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0094-binary-tree-inorder-traversal.java",
+          "path": "leetcode-solutions/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
+          "sha": "76573ee4be849d46dd7eaf2c53f5992ddbb2b0bd",
+          "lastSyncedAt": "2026-12-15T16:57:09.769Z"
         }
       ]
     },
