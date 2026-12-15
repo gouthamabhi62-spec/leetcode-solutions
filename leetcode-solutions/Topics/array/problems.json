@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:40:10.129Z",
+  "updatedAt": "2026-12-15T16:40:25.121Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0283-move-zeroes/0283-move-zeroes.java",
           "sha": "900460e120ebf5ba376792068a6622e2e6d630c7",
           "lastSyncedAt": "2026-12-15T16:39:27.475Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "leetcode-solutions/0300-longest-increasing-subsequence/",
+      "readmePath": "leetcode-solutions/0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0300-longest-increasing-subsequence.java",
+          "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
+          "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
+          "lastSyncedAt": "2026-12-15T16:40:25.121Z"
         }
       ]
     },
