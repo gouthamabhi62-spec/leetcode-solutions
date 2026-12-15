@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:12:37.051Z",
+  "updatedAt": "2026-12-15T17:12:49.029Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1304,6 +1304,26 @@
           "path": "leetcode-solutions/1822-sign-of-the-product-of-an-array/1822-sign-of-the-product-of-an-array.java",
           "sha": "f2c6f01796775ec7e3104d35106e4ab1210335c0",
           "lastSyncedAt": "2026-12-15T17:11:29.523Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "leetcode-solutions/1929-concatenation-of-array/",
+      "readmePath": "leetcode-solutions/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1929-concatenation-of-array.java",
+          "path": "leetcode-solutions/1929-concatenation-of-array/1929-concatenation-of-array.java",
+          "sha": "fd66b358f8e7c5a4f22538b9a372e999925606a5",
+          "lastSyncedAt": "2026-12-15T17:12:49.029Z"
         }
       ]
     },
