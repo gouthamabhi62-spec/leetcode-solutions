@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:49:37.055Z",
+  "updatedAt": "2026-12-15T16:49:45.334Z",
   "problems": [
     {
       "frontendId": "1",
@@ -464,6 +464,26 @@
           "path": "leetcode-solutions/2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
           "sha": "d026694729d11043137369ea86936555205d56f3",
           "lastSyncedAt": "2026-12-15T16:38:24.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2586",
+      "title": "Count the Number of Vowel Strings in Range",
+      "slug": "count-the-number-of-vowel-strings-in-range",
+      "problemName": "2586-count-the-number-of-vowel-strings-in-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-vowel-strings-in-range/",
+      "folderPath": "leetcode-solutions/2586-count-the-number-of-vowel-strings-in-range/",
+      "readmePath": "leetcode-solutions/2586-count-the-number-of-vowel-strings-in-range/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2586-count-the-number-of-vowel-strings-in-range.java",
+          "path": "leetcode-solutions/2586-count-the-number-of-vowel-strings-in-range/2586-count-the-number-of-vowel-strings-in-range.java",
+          "sha": "1a2fda606c5b96f062ebc404b42ebe7734ca8dda",
+          "lastSyncedAt": "2026-12-15T16:49:45.334Z"
         }
       ]
     },
