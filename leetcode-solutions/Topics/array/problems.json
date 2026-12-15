@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:54:05.819Z",
+  "updatedAt": "2026-12-15T16:54:27.039Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
           "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
           "lastSyncedAt": "2026-12-15T16:40:25.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "413",
+      "title": "Arithmetic Slices",
+      "slug": "arithmetic-slices",
+      "problemName": "0413-arithmetic-slices",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/arithmetic-slices/",
+      "folderPath": "leetcode-solutions/0413-arithmetic-slices/",
+      "readmePath": "leetcode-solutions/0413-arithmetic-slices/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0413-arithmetic-slices.java",
+          "path": "leetcode-solutions/0413-arithmetic-slices/0413-arithmetic-slices.java",
+          "sha": "75f3a3eaf50bad1ade41165ae0fa31947aa6b845",
+          "lastSyncedAt": "2026-12-15T16:54:27.039Z"
         }
       ]
     },
