@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:50:37.598Z",
+  "updatedAt": "2026-12-15T16:51:24.609Z",
   "problems": [
     {
       "frontendId": "164",
@@ -144,6 +144,26 @@
           "path": "leetcode-solutions/1200-minimum-absolute-difference/1200-minimum-absolute-difference.java",
           "sha": "91981355374ba9431931521304dd6dab86bb839a",
           "lastSyncedAt": "2026-12-15T16:48:40.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "leetcode-solutions/1636-sort-array-by-increasing-frequency/",
+      "readmePath": "leetcode-solutions/1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1636-sort-array-by-increasing-frequency.java",
+          "path": "leetcode-solutions/1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.java",
+          "sha": "00516c8c978996d1fe0b47961faf757a5fc87f57",
+          "lastSyncedAt": "2026-12-15T16:51:24.609Z"
         }
       ]
     },
