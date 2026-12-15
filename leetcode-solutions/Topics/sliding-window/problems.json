@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T16:53:36.626Z",
+  "updatedAt": "2026-12-15T16:53:50.755Z",
   "problems": [
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "leetcode-solutions/1763-longest-nice-substring/",
+      "readmePath": "leetcode-solutions/1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1763-longest-nice-substring.java",
+          "path": "leetcode-solutions/1763-longest-nice-substring/1763-longest-nice-substring.java",
+          "sha": "009257d4304982cf23cff93782a20d5e817d5b23",
+          "lastSyncedAt": "2026-12-15T16:53:50.755Z"
+        }
+      ]
+    },
     {
       "frontendId": "1876",
       "title": "Substrings of Size Three with Distinct Characters",
