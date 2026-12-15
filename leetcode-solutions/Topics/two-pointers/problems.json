@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T16:58:23.680Z",
+  "updatedAt": "2026-12-15T16:59:04.816Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "leetcode-solutions/0541-reverse-string-ii/0541-reverse-string-ii.java",
           "sha": "58af6bf2837cf5b7cf04c7aa1dec55f97806a057",
           "lastSyncedAt": "2026-12-15T16:39:35.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "leetcode-solutions/0633-sum-of-square-numbers/",
+      "readmePath": "leetcode-solutions/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0633-sum-of-square-numbers.java",
+          "path": "leetcode-solutions/0633-sum-of-square-numbers/0633-sum-of-square-numbers.java",
+          "sha": "aae02002ff3c90c65f9a0d63968ccc003fc1573f",
+          "lastSyncedAt": "2026-12-15T16:59:04.816Z"
         }
       ]
     },
