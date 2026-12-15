@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:11:03.335Z",
+  "updatedAt": "2026-12-15T17:11:17.340Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1204,6 +1204,26 @@
           "path": "leetcode-solutions/1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.java",
           "sha": "00516c8c978996d1fe0b47961faf757a5fc87f57",
           "lastSyncedAt": "2026-12-15T16:51:24.609Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "leetcode-solutions/1748-sum-of-unique-elements/",
+      "readmePath": "leetcode-solutions/1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1748-sum-of-unique-elements.java",
+          "path": "leetcode-solutions/1748-sum-of-unique-elements/1748-sum-of-unique-elements.java",
+          "sha": "ce2bf976643dc8ac1d6557fcf9f74f91cd2e2201",
+          "lastSyncedAt": "2026-12-15T17:11:17.340Z"
         }
       ]
     },
