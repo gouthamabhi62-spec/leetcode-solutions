@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "backtracking",
+    "name": "Backtracking",
+    "tagId": "14"
+  },
+  "updatedAt": "2026-12-15T16:36:47.639Z",
+  "problems": [
+    {
+      "frontendId": "1096",
+      "title": "Brace Expansion II",
+      "slug": "brace-expansion-ii",
+      "problemName": "1096-brace-expansion-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/brace-expansion-ii/",
+      "folderPath": "leetcode-solutions/1096-brace-expansion-ii/",
+      "readmePath": "leetcode-solutions/1096-brace-expansion-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1096-brace-expansion-ii.java",
+          "path": "leetcode-solutions/1096-brace-expansion-ii/1096-brace-expansion-ii.java",
+          "sha": "904b1bd31d82bb0ca1b40523189109fb243527f3",
+          "lastSyncedAt": "2026-12-15T16:36:47.639Z"
+        }
+      ]
+    }
+  ]
+}
