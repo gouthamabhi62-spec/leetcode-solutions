@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:55:09.212Z",
+  "updatedAt": "2026-12-15T16:55:32.422Z",
   "problems": [
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "leetcode-solutions/0209-minimum-size-subarray-sum/",
+      "readmePath": "leetcode-solutions/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0209-minimum-size-subarray-sum.java",
+          "path": "leetcode-solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
+          "sha": "a2d0bc5829f9ccf702a141378cd4dc2cd084e218",
+          "lastSyncedAt": "2026-12-15T16:55:32.422Z"
+        }
+      ]
+    },
     {
       "frontendId": "300",
       "title": "Longest Increasing Subsequence",
