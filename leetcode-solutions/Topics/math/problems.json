@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:45:47.668Z",
+  "updatedAt": "2026-12-15T16:46:18.811Z",
   "problems": [
     {
       "frontendId": "89",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "49a0ec71c6e3ed2e1dee7584e511a4cb5af55b0c",
           "lastSyncedAt": "2026-12-15T16:45:47.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2578",
+      "title": "Split With Minimum Sum",
+      "slug": "split-with-minimum-sum",
+      "problemName": "2578-split-with-minimum-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-with-minimum-sum/",
+      "folderPath": "leetcode-solutions/2578-split-with-minimum-sum/",
+      "readmePath": "leetcode-solutions/2578-split-with-minimum-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2578-split-with-minimum-sum.java",
+          "path": "leetcode-solutions/2578-split-with-minimum-sum/2578-split-with-minimum-sum.java",
+          "sha": "d3c72eeb24718a47b8ad8bf340d1f3b3fb348ff3",
+          "lastSyncedAt": "2026-12-15T16:46:18.811Z"
         }
       ]
     },
