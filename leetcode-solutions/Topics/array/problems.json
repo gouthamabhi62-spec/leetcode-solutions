@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:14:15.844Z",
+  "updatedAt": "2026-12-15T17:14:22.315Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1783,7 +1783,7 @@
           "filename": "3151-special-array-i.java",
           "path": "leetcode-solutions/3151-special-array-i/3151-special-array-i.java",
           "sha": "d25b87b295ea50fce0f8e7b0dbda69e1ea53309b",
-          "lastSyncedAt": "2026-12-15T16:37:35.680Z"
+          "lastSyncedAt": "2026-12-15T17:14:22.315Z"
         }
       ]
     },
