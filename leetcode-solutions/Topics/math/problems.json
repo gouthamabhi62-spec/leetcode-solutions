@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:55:46.257Z",
+  "updatedAt": "2026-12-15T16:59:04.816Z",
   "problems": [
     {
       "frontendId": "89",
@@ -124,6 +124,26 @@
           "path": "leetcode-solutions/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "86aba5e965040cf8931c348b0191eba5a5a048ea",
           "lastSyncedAt": "2026-12-15T16:52:12.656Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "leetcode-solutions/0633-sum-of-square-numbers/",
+      "readmePath": "leetcode-solutions/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0633-sum-of-square-numbers.java",
+          "path": "leetcode-solutions/0633-sum-of-square-numbers/0633-sum-of-square-numbers.java",
+          "sha": "aae02002ff3c90c65f9a0d63968ccc003fc1573f",
+          "lastSyncedAt": "2026-12-15T16:59:04.816Z"
         }
       ]
     },
