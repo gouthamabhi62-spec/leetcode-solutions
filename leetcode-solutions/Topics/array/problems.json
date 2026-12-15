@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:12:18.938Z",
+  "updatedAt": "2026-12-15T17:12:28.564Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1824,6 +1824,26 @@
           "path": "leetcode-solutions/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.java",
           "sha": "b161f3915a899332da107f295791c4e4a88aee8c",
           "lastSyncedAt": "2026-12-15T17:07:36.773Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3550",
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "slug": "smallest-index-with-digit-sum-equal-to-index",
+      "problemName": "3550-smallest-index-with-digit-sum-equal-to-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/",
+      "folderPath": "leetcode-solutions/3550-smallest-index-with-digit-sum-equal-to-index/",
+      "readmePath": "leetcode-solutions/3550-smallest-index-with-digit-sum-equal-to-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3550-smallest-index-with-digit-sum-equal-to-index.java",
+          "path": "leetcode-solutions/3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.java",
+          "sha": "e46af234f7f46e0e7d208bfa94654587ad922890",
+          "lastSyncedAt": "2026-12-15T17:12:28.564Z"
         }
       ]
     },
