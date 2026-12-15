@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:18:55.304Z",
+  "updatedAt": "2026-12-15T17:19:04.873Z",
   "problems": [
     {
       "frontendId": "7",
@@ -863,7 +863,7 @@
           "filename": "2578-split-with-minimum-sum.java",
           "path": "leetcode-solutions/2578-split-with-minimum-sum/2578-split-with-minimum-sum.java",
           "sha": "d3c72eeb24718a47b8ad8bf340d1f3b3fb348ff3",
-          "lastSyncedAt": "2026-12-15T16:46:18.811Z"
+          "lastSyncedAt": "2026-12-15T17:19:04.873Z"
         }
       ]
     },
