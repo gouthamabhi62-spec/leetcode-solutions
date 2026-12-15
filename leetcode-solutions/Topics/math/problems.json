@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:53:19.755Z",
+  "updatedAt": "2026-12-15T16:55:46.257Z",
   "problems": [
     {
       "frontendId": "89",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0089-gray-code/0089-gray-code.java",
           "sha": "9ed03adcbbcf178750fe4064dca6397331a5b8b3",
           "lastSyncedAt": "2026-12-15T16:45:04.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "263",
+      "title": "Ugly Number",
+      "slug": "ugly-number",
+      "problemName": "0263-ugly-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number/",
+      "folderPath": "leetcode-solutions/0263-ugly-number/",
+      "readmePath": "leetcode-solutions/0263-ugly-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0263-ugly-number.java",
+          "path": "leetcode-solutions/0263-ugly-number/0263-ugly-number.java",
+          "sha": "4b57c29609cf8ec224d10688627f978371bb5556",
+          "lastSyncedAt": "2026-12-15T16:55:46.257Z"
         }
       ]
     },
