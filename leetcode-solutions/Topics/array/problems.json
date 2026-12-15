@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:39:53.510Z",
+  "updatedAt": "2026-12-15T16:40:10.129Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0001-two-sum/0001-two-sum.cpp",
           "sha": "bbbe6ac9a145fd0144908068be122516874778d3",
           "lastSyncedAt": "2026-12-15T16:36:41.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "leetcode-solutions/0053-maximum-subarray/",
+      "readmePath": "leetcode-solutions/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "leetcode-solutions/0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "6d477b939df1053197c431da20a1f3b115c1c16d",
+          "lastSyncedAt": "2026-12-15T16:40:10.129Z"
         }
       ]
     },
