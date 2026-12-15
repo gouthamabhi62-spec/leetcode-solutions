@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:12:03.595Z",
+  "updatedAt": "2026-12-15T17:12:11.890Z",
   "problems": [
     {
       "frontendId": "7",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0007-reverse-integer/0007-reverse-integer.cpp",
           "sha": "dfe5a6b7315ebe8c84bc6e1d94f8ad398e85e86f",
           "lastSyncedAt": "2026-12-15T17:08:06.193Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "leetcode-solutions/0009-palindrome-number/",
+      "readmePath": "leetcode-solutions/0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0009-palindrome-number.java",
+          "path": "leetcode-solutions/0009-palindrome-number/0009-palindrome-number.java",
+          "sha": "476ead29157564f48d6bad4762a97f7d16dba1bc",
+          "lastSyncedAt": "2026-12-15T17:12:11.890Z"
         }
       ]
     },
