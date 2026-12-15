@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T17:17:15.103Z",
+  "updatedAt": "2026-12-15T17:17:32.057Z",
   "problems": [
     {
       "frontendId": "3",
@@ -403,7 +403,7 @@
           "filename": "0921-minimum-add-to-make-parentheses-valid.java",
           "path": "leetcode-solutions/0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.java",
           "sha": "b38596b4ff40fa72a70390b9727bfc12a27b2962",
-          "lastSyncedAt": "2026-12-15T16:42:21.230Z"
+          "lastSyncedAt": "2026-12-15T17:17:32.057Z"
         }
       ]
     },
