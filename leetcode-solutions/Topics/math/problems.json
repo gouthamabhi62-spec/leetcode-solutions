@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:46:30.679Z",
+  "updatedAt": "2026-12-15T16:46:37.200Z",
   "problems": [
     {
       "frontendId": "89",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "49a0ec71c6e3ed2e1dee7584e511a4cb5af55b0c",
           "lastSyncedAt": "2026-12-15T16:45:47.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "812",
+      "title": "Largest Triangle Area",
+      "slug": "largest-triangle-area",
+      "problemName": "0812-largest-triangle-area",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-triangle-area/",
+      "folderPath": "leetcode-solutions/0812-largest-triangle-area/",
+      "readmePath": "leetcode-solutions/0812-largest-triangle-area/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0812-largest-triangle-area.java",
+          "path": "leetcode-solutions/0812-largest-triangle-area/0812-largest-triangle-area.java",
+          "sha": "6070bd2abfe3dd60e6055d81eab6fcb21325d04b",
+          "lastSyncedAt": "2026-12-15T16:46:37.200Z"
         }
       ]
     },
