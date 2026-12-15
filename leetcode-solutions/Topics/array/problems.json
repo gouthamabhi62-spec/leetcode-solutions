@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:11:29.523Z",
+  "updatedAt": "2026-12-15T17:11:39.841Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1184,6 +1184,26 @@
           "path": "leetcode-solutions/1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java",
           "sha": "a798e21cf7d997b7c5262cf5f1655d1499f1a772",
           "lastSyncedAt": "2026-12-15T17:01:07.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1394",
+      "title": "Find Lucky Integer in an Array",
+      "slug": "find-lucky-integer-in-an-array",
+      "problemName": "1394-find-lucky-integer-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-lucky-integer-in-an-array/",
+      "folderPath": "leetcode-solutions/1394-find-lucky-integer-in-an-array/",
+      "readmePath": "leetcode-solutions/1394-find-lucky-integer-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1394-find-lucky-integer-in-an-array.java",
+          "path": "leetcode-solutions/1394-find-lucky-integer-in-an-array/1394-find-lucky-integer-in-an-array.java",
+          "sha": "8169913c7c729f604b1d49432d7057a6ffb90a28",
+          "lastSyncedAt": "2026-12-15T17:11:39.841Z"
         }
       ]
     },
