@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:54:55.958Z",
+  "updatedAt": "2026-12-15T16:55:09.212Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "leetcode-solutions/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "86aba5e965040cf8931c348b0191eba5a5a048ea",
           "lastSyncedAt": "2026-12-15T16:52:12.656Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "713",
+      "title": "Subarray Product Less Than K",
+      "slug": "subarray-product-less-than-k",
+      "problemName": "0713-subarray-product-less-than-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+      "folderPath": "leetcode-solutions/0713-subarray-product-less-than-k/",
+      "readmePath": "leetcode-solutions/0713-subarray-product-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0713-subarray-product-less-than-k.java",
+          "path": "leetcode-solutions/0713-subarray-product-less-than-k/0713-subarray-product-less-than-k.java",
+          "sha": "3d77efff357baa9a28fc09202648837090f32702",
+          "lastSyncedAt": "2026-12-15T16:55:09.212Z"
         }
       ]
     },
