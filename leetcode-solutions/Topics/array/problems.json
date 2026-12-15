@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:44:18.044Z",
+  "updatedAt": "2026-12-15T16:45:28.481Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "6d477b939df1053197c431da20a1f3b115c1c16d",
           "lastSyncedAt": "2026-12-15T16:40:10.129Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "55",
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "problemName": "0055-jump-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+      "folderPath": "leetcode-solutions/0055-jump-game/",
+      "readmePath": "leetcode-solutions/0055-jump-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0055-jump-game.java",
+          "path": "leetcode-solutions/0055-jump-game/0055-jump-game.java",
+          "sha": "7223ce446ff550e0b2ebed3fd38404fc7d84654d",
+          "lastSyncedAt": "2026-12-15T16:45:28.481Z"
         }
       ]
     },
