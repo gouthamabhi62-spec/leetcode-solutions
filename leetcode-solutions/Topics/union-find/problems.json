@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-15T16:42:06.406Z",
+  "updatedAt": "2026-12-15T17:17:22.752Z",
   "problems": [
     {
       "frontendId": "128",
@@ -23,7 +23,7 @@
           "filename": "0128-longest-consecutive-sequence.java",
           "path": "leetcode-solutions/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
           "sha": "4abde94356478ca21842a3d674ef016c4354f1ff",
-          "lastSyncedAt": "2026-12-15T16:42:06.406Z"
+          "lastSyncedAt": "2026-12-15T17:17:22.752Z"
         }
       ]
     }
