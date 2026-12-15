@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-15T16:39:53.510Z",
+  "problems": [
+    {
+      "frontendId": "2974",
+      "title": "Minimum Number Game",
+      "slug": "minimum-number-game",
+      "problemName": "2974-minimum-number-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-game/",
+      "folderPath": "leetcode-solutions/2974-minimum-number-game/",
+      "readmePath": "leetcode-solutions/2974-minimum-number-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2974-minimum-number-game.java",
+          "path": "leetcode-solutions/2974-minimum-number-game/2974-minimum-number-game.java",
+          "sha": "bbf6ff9eac43c67e6b8f93577db157eaeb5ab7aa",
+          "lastSyncedAt": "2026-12-15T16:39:53.510Z"
+        }
+      ]
+    }
+  ]
+}
