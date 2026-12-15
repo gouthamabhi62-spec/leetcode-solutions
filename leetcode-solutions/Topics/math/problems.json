@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:11:29.523Z",
+  "updatedAt": "2026-12-15T17:12:03.595Z",
   "problems": [
     {
       "frontendId": "7",
@@ -724,6 +724,26 @@
           "path": "leetcode-solutions/2413-smallest-even-multiple/2413-smallest-even-multiple.java",
           "sha": "a3727cefecd23d86636372a0ee92062510b7af01",
           "lastSyncedAt": "2026-12-15T16:51:17.170Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2469",
+      "title": "Convert the Temperature",
+      "slug": "convert-the-temperature",
+      "problemName": "2469-convert-the-temperature",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-the-temperature/",
+      "folderPath": "leetcode-solutions/2469-convert-the-temperature/",
+      "readmePath": "leetcode-solutions/2469-convert-the-temperature/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2469-convert-the-temperature.java",
+          "path": "leetcode-solutions/2469-convert-the-temperature/2469-convert-the-temperature.java",
+          "sha": "d738b3064942534ab018753ae661ec74f44390f9",
+          "lastSyncedAt": "2026-12-15T17:12:03.595Z"
         }
       ]
     },
