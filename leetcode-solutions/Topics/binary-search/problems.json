@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:00:42.242Z",
+  "updatedAt": "2026-12-15T17:01:07.341Z",
   "problems": [
     {
       "frontendId": "209",
@@ -144,6 +144,26 @@
           "path": "leetcode-solutions/0875-koko-eating-bananas/0875-koko-eating-bananas.java",
           "sha": "1148da6b3acb339d2f5e88f41b56ad1ece379840",
           "lastSyncedAt": "2026-12-15T17:00:42.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1346",
+      "title": "Check If N and Its Double Exist",
+      "slug": "check-if-n-and-its-double-exist",
+      "problemName": "1346-check-if-n-and-its-double-exist",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-n-and-its-double-exist/",
+      "folderPath": "leetcode-solutions/1346-check-if-n-and-its-double-exist/",
+      "readmePath": "leetcode-solutions/1346-check-if-n-and-its-double-exist/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1346-check-if-n-and-its-double-exist.java",
+          "path": "leetcode-solutions/1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java",
+          "sha": "a798e21cf7d997b7c5262cf5f1655d1499f1a772",
+          "lastSyncedAt": "2026-12-15T17:01:07.341Z"
         }
       ]
     },
