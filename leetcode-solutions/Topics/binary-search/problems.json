@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:02:29.733Z",
+  "updatedAt": "2026-12-15T17:02:47.134Z",
   "problems": [
     {
       "frontendId": "167",
@@ -144,6 +144,26 @@
           "path": "leetcode-solutions/0633-sum-of-square-numbers/0633-sum-of-square-numbers.java",
           "sha": "aae02002ff3c90c65f9a0d63968ccc003fc1573f",
           "lastSyncedAt": "2026-12-15T16:59:04.816Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "leetcode-solutions/0704-binary-search/",
+      "readmePath": "leetcode-solutions/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "leetcode-solutions/0704-binary-search/0704-binary-search.java",
+          "sha": "ff6caf0a8e4dd4a934def4325011d3868db395b4",
+          "lastSyncedAt": "2026-12-15T17:02:47.134Z"
         }
       ]
     },
