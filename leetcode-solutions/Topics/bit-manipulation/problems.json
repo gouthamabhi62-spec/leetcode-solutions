@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-15T16:57:53.808Z",
+  "updatedAt": "2026-12-15T16:58:32.343Z",
   "problems": [
     {
       "frontendId": "78",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0136-single-number/0136-single-number.java",
           "sha": "dfc7c0511974d812ed759817ff3dff9de90f3387",
           "lastSyncedAt": "2026-12-15T16:57:53.808Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "leetcode-solutions/0190-reverse-bits/",
+      "readmePath": "leetcode-solutions/0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0190-reverse-bits.java",
+          "path": "leetcode-solutions/0190-reverse-bits/0190-reverse-bits.java",
+          "sha": "9a3b8a2c24a029190efef2f483e8ebd5aaa83292",
+          "lastSyncedAt": "2026-12-15T16:58:32.343Z"
         }
       ]
     },
