@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T16:47:55.796Z",
+  "updatedAt": "2026-12-15T16:51:24.609Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "leetcode-solutions/1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "904b1bd31d82bb0ca1b40523189109fb243527f3",
           "lastSyncedAt": "2026-12-15T16:36:47.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "leetcode-solutions/1636-sort-array-by-increasing-frequency/",
+      "readmePath": "leetcode-solutions/1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1636-sort-array-by-increasing-frequency.java",
+          "path": "leetcode-solutions/1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.java",
+          "sha": "00516c8c978996d1fe0b47961faf757a5fc87f57",
+          "lastSyncedAt": "2026-12-15T16:51:24.609Z"
         }
       ]
     },
