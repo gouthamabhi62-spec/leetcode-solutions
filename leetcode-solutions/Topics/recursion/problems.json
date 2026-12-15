@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-15T17:05:29.571Z",
+  "updatedAt": "2026-12-15T17:06:08.432Z",
   "problems": [
     {
       "frontendId": "50",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0050-powx-n/0050-powx-n.java",
           "sha": "8e0b76730749a4ab35c6944e5331205f16f9e174",
           "lastSyncedAt": "2026-12-15T17:05:29.571Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "leetcode-solutions/0234-palindrome-linked-list/",
+      "readmePath": "leetcode-solutions/0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0234-palindrome-linked-list.cpp",
+          "path": "leetcode-solutions/0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
+          "sha": "9624bfe67b61340c0ce159fafbfcfc1e42fb688b",
+          "lastSyncedAt": "2026-12-15T17:06:08.432Z"
         }
       ]
     }
