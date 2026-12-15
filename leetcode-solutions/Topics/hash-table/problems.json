@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T17:05:13.393Z",
+  "updatedAt": "2026-12-15T17:07:12.581Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "leetcode-solutions/1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "a851a2ef9977063e6944f795151fd4700ec02e0e",
           "lastSyncedAt": "2026-12-15T16:53:36.626Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2094",
+      "title": "Finding 3-Digit Even Numbers",
+      "slug": "finding-3-digit-even-numbers",
+      "problemName": "2094-finding-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-3-digit-even-numbers/",
+      "folderPath": "leetcode-solutions/2094-finding-3-digit-even-numbers/",
+      "readmePath": "leetcode-solutions/2094-finding-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2094-finding-3-digit-even-numbers.java",
+          "path": "leetcode-solutions/2094-finding-3-digit-even-numbers/2094-finding-3-digit-even-numbers.java",
+          "sha": "c77e2cefc67e3ddf5b31b022885e7da63fba0cc1",
+          "lastSyncedAt": "2026-12-15T17:07:12.581Z"
         }
       ]
     },
