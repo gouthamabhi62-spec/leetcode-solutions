@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-15T17:14:46.685Z",
+  "updatedAt": "2026-12-15T17:21:16.456Z",
   "problems": [
     {
       "frontendId": "169",
@@ -143,7 +143,7 @@
           "filename": "2586-count-the-number-of-vowel-strings-in-range.java",
           "path": "leetcode-solutions/2586-count-the-number-of-vowel-strings-in-range/2586-count-the-number-of-vowel-strings-in-range.java",
           "sha": "1a2fda606c5b96f062ebc404b42ebe7734ca8dda",
-          "lastSyncedAt": "2026-12-15T16:49:45.334Z"
+          "lastSyncedAt": "2026-12-15T17:21:16.456Z"
         }
       ]
     },
