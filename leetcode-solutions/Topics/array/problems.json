@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:02:29.733Z",
+  "updatedAt": "2026-12-15T17:02:47.134Z",
   "problems": [
     {
       "frontendId": "1",
@@ -584,6 +584,26 @@
           "path": "leetcode-solutions/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
           "sha": "d14bed9fe150902f7947394caed5ebc1c8cd6576",
           "lastSyncedAt": "2026-12-15T16:55:23.196Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "leetcode-solutions/0704-binary-search/",
+      "readmePath": "leetcode-solutions/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "leetcode-solutions/0704-binary-search/0704-binary-search.java",
+          "sha": "ff6caf0a8e4dd4a934def4325011d3868db395b4",
+          "lastSyncedAt": "2026-12-15T17:02:47.134Z"
         }
       ]
     },
