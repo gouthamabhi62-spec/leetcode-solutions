@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:53:50.755Z",
+  "updatedAt": "2026-12-15T16:54:17.109Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "leetcode-solutions/0409-longest-palindrome/0409-longest-palindrome.java",
           "sha": "77a5161f2a7cd715a128ea1fc59812a84a924177",
           "lastSyncedAt": "2026-12-15T16:41:54.620Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "problemName": "0438-find-all-anagrams-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+      "folderPath": "leetcode-solutions/0438-find-all-anagrams-in-a-string/",
+      "readmePath": "leetcode-solutions/0438-find-all-anagrams-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0438-find-all-anagrams-in-a-string.java",
+          "path": "leetcode-solutions/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
+          "sha": "9bcc129d86f52f8069dce3828b35a0015622e996",
+          "lastSyncedAt": "2026-12-15T16:54:17.109Z"
         }
       ]
     },
