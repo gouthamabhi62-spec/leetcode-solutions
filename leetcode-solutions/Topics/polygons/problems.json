@@ -5,8 +5,28 @@
     "name": "Polygons",
     "tagId": "122071"
   },
-  "updatedAt": "2026-12-15T16:37:56.516Z",
+  "updatedAt": "2026-12-15T16:46:37.200Z",
   "problems": [
+    {
+      "frontendId": "812",
+      "title": "Largest Triangle Area",
+      "slug": "largest-triangle-area",
+      "problemName": "0812-largest-triangle-area",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-triangle-area/",
+      "folderPath": "leetcode-solutions/0812-largest-triangle-area/",
+      "readmePath": "leetcode-solutions/0812-largest-triangle-area/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0812-largest-triangle-area.java",
+          "path": "leetcode-solutions/0812-largest-triangle-area/0812-largest-triangle-area.java",
+          "sha": "6070bd2abfe3dd60e6055d81eab6fcb21325d04b",
+          "lastSyncedAt": "2026-12-15T16:46:37.200Z"
+        }
+      ]
+    },
     {
       "frontendId": "3024",
       "title": "Type of Triangle",
