@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T16:48:50.182Z",
+  "updatedAt": "2026-12-15T16:53:06.890Z",
   "problems": [
     {
       "frontendId": "1984",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
           "sha": "234bf25aa6c2aed7137393ac4ed185337346aae5",
           "lastSyncedAt": "2026-12-15T16:48:50.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3364",
+      "title": "Minimum Positive Sum Subarray ",
+      "slug": "minimum-positive-sum-subarray",
+      "problemName": "3364-minimum-positive-sum-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-positive-sum-subarray/",
+      "folderPath": "leetcode-solutions/3364-minimum-positive-sum-subarray/",
+      "readmePath": "leetcode-solutions/3364-minimum-positive-sum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3364-minimum-positive-sum-subarray.java",
+          "path": "leetcode-solutions/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
+          "sha": "35be4854011cfb086027896f9593789698a9dd2b",
+          "lastSyncedAt": "2026-12-15T16:53:06.890Z"
         }
       ]
     }
