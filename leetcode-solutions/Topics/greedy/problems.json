@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-15T16:42:21.230Z",
+  "updatedAt": "2026-12-15T16:43:08.800Z",
   "problems": [
     {
       "frontendId": "409",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0670-maximum-swap/0670-maximum-swap.java",
           "sha": "b1077d057d9e58fb586598fb2871803975993d1b",
           "lastSyncedAt": "2026-12-15T16:40:54.135Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "leetcode-solutions/0678-valid-parenthesis-string/",
+      "readmePath": "leetcode-solutions/0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0678-valid-parenthesis-string.java",
+          "path": "leetcode-solutions/0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
+          "sha": "48aa19a63e5d3aa6220b3e7f0f7a2b458bfa1de1",
+          "lastSyncedAt": "2026-12-15T16:43:08.800Z"
         }
       ]
     },
