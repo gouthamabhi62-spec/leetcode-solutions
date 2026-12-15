@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:39:06.994Z",
+  "updatedAt": "2026-12-15T16:39:18.131Z",
   "problems": [
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "leetcode-solutions/0905-sort-array-by-parity/",
+      "readmePath": "leetcode-solutions/0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0905-sort-array-by-parity.java",
+          "path": "leetcode-solutions/0905-sort-array-by-parity/0905-sort-array-by-parity.java",
+          "sha": "c4cb5be86cdc5c30e745c33c22bef3b2113f6536",
+          "lastSyncedAt": "2026-12-15T16:39:18.131Z"
+        }
+      ]
+    },
     {
       "frontendId": "922",
       "title": "Sort Array By Parity II",
