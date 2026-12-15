@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:12:58.274Z",
+  "updatedAt": "2026-12-15T17:13:12.389Z",
   "problems": [
     {
       "frontendId": "7",
@@ -304,6 +304,26 @@
           "path": "leetcode-solutions/0231-power-of-two/0231-power-of-two.java",
           "sha": "422c8259a3706ae4384d5b69fa1b6c2f3912ad06",
           "lastSyncedAt": "2026-12-15T17:06:23.701Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "leetcode-solutions/0258-add-digits/",
+      "readmePath": "leetcode-solutions/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "leetcode-solutions/0258-add-digits/0258-add-digits.java",
+          "sha": "d5d71cbbde5c1f10e04905b0fb0707f06487dd2c",
+          "lastSyncedAt": "2026-12-15T17:13:12.389Z"
         }
       ]
     },
