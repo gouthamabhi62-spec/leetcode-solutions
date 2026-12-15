@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:59:27.272Z",
+  "updatedAt": "2026-12-15T16:59:37.242Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
           "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
           "lastSyncedAt": "2026-12-15T16:40:25.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "leetcode-solutions/0349-intersection-of-two-arrays/",
+      "readmePath": "leetcode-solutions/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0349-intersection-of-two-arrays.java",
+          "path": "leetcode-solutions/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
+          "sha": "06970cfd171bb7252ee622126f833460f26a4ce7",
+          "lastSyncedAt": "2026-12-15T16:59:37.242Z"
         }
       ]
     },
