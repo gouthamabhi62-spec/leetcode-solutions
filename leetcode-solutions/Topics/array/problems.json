@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:45:28.481Z",
+  "updatedAt": "2026-12-15T16:46:00.190Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "leetcode-solutions/2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
           "sha": "d026694729d11043137369ea86936555205d56f3",
           "lastSyncedAt": "2026-12-15T16:38:24.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2643",
+      "title": "Row With Maximum Ones",
+      "slug": "row-with-maximum-ones",
+      "problemName": "2643-row-with-maximum-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/row-with-maximum-ones/",
+      "folderPath": "leetcode-solutions/2643-row-with-maximum-ones/",
+      "readmePath": "leetcode-solutions/2643-row-with-maximum-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2643-row-with-maximum-ones.java",
+          "path": "leetcode-solutions/2643-row-with-maximum-ones/2643-row-with-maximum-ones.java",
+          "sha": "81e9fbec434e48fd7f2b569a7d9b9bfc0fe05188",
+          "lastSyncedAt": "2026-12-15T16:46:00.190Z"
         }
       ]
     },
