@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T16:54:55.958Z",
+  "updatedAt": "2026-12-15T16:55:53.118Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
           "sha": "4abde94356478ca21842a3d674ef016c4354f1ff",
           "lastSyncedAt": "2026-12-15T16:42:06.406Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "leetcode-solutions/0242-valid-anagram/",
+      "readmePath": "leetcode-solutions/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "leetcode-solutions/0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "87248d98e7b6080e8658179579606bf05a5075bd",
+          "lastSyncedAt": "2026-12-15T16:55:53.118Z"
         }
       ]
     },
