@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:59:37.242Z",
+  "updatedAt": "2026-12-15T16:59:53.021Z",
   "problems": [
     {
       "frontendId": "164",
@@ -164,6 +164,26 @@
           "path": "leetcode-solutions/0905-sort-array-by-parity/0905-sort-array-by-parity.java",
           "sha": "c4cb5be86cdc5c30e745c33c22bef3b2113f6536",
           "lastSyncedAt": "2026-12-15T16:39:18.131Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "leetcode-solutions/0912-sort-an-array/",
+      "readmePath": "leetcode-solutions/0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0912-sort-an-array.java",
+          "path": "leetcode-solutions/0912-sort-an-array/0912-sort-an-array.java",
+          "sha": "b9767b267877e82ecacbfdf8a0bc216994d70a74",
+          "lastSyncedAt": "2026-12-15T16:59:53.021Z"
         }
       ]
     },
