@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-15T16:57:28.433Z",
+  "updatedAt": "2026-12-15T16:57:36.776Z",
   "problems": [
     {
       "frontendId": "83",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java",
           "sha": "b2dcc8183832c8f232871e7de5830a66c64b651f",
           "lastSyncedAt": "2026-12-15T16:57:28.433Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "leetcode-solutions/0141-linked-list-cycle/",
+      "readmePath": "leetcode-solutions/0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0141-linked-list-cycle.java",
+          "path": "leetcode-solutions/0141-linked-list-cycle/0141-linked-list-cycle.java",
+          "sha": "a8bc3298546bc77792e33b17a51eb4ea8df87ed8",
+          "lastSyncedAt": "2026-12-15T16:57:36.776Z"
         }
       ]
     }
