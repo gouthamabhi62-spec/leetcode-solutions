@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T16:42:36.464Z",
+  "updatedAt": "2026-12-15T16:43:08.800Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
           "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
           "lastSyncedAt": "2026-12-15T16:40:25.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "leetcode-solutions/0678-valid-parenthesis-string/",
+      "readmePath": "leetcode-solutions/0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0678-valid-parenthesis-string.java",
+          "path": "leetcode-solutions/0678-valid-parenthesis-string/0678-valid-parenthesis-string.java",
+          "sha": "48aa19a63e5d3aa6220b3e7f0f7a2b458bfa1de1",
+          "lastSyncedAt": "2026-12-15T16:43:08.800Z"
         }
       ]
     },
