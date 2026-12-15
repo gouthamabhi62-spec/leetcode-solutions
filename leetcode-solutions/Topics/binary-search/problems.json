@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:55:32.422Z",
+  "updatedAt": "2026-12-15T16:58:52.290Z",
   "problems": [
     {
       "frontendId": "209",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "3039866c32470e7a7a7d32c268f06dbaddce2985",
           "lastSyncedAt": "2026-12-15T16:37:24.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "leetcode-solutions/2089-find-target-indices-after-sorting-array/",
+      "readmePath": "leetcode-solutions/2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2089-find-target-indices-after-sorting-array.java",
+          "path": "leetcode-solutions/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
+          "sha": "f59005f188e2a226caf03b7033a35d2f5ca3008d",
+          "lastSyncedAt": "2026-12-15T16:58:52.290Z"
         }
       ]
     },
