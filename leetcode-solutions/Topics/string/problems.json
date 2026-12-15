@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:36:47.639Z",
+  "updatedAt": "2026-12-15T16:39:35.230Z",
   "problems": [
+    {
+      "frontendId": "541",
+      "title": "Reverse String II",
+      "slug": "reverse-string-ii",
+      "problemName": "0541-reverse-string-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string-ii/",
+      "folderPath": "leetcode-solutions/0541-reverse-string-ii/",
+      "readmePath": "leetcode-solutions/0541-reverse-string-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0541-reverse-string-ii.java",
+          "path": "leetcode-solutions/0541-reverse-string-ii/0541-reverse-string-ii.java",
+          "sha": "58af6bf2837cf5b7cf04c7aa1dec55f97806a057",
+          "lastSyncedAt": "2026-12-15T16:39:35.230Z"
+        }
+      ]
+    },
     {
       "frontendId": "1096",
       "title": "Brace Expansion II",
