@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-15T17:04:46.732Z",
+  "updatedAt": "2026-12-15T17:13:12.389Z",
   "problems": [
     {
       "frontendId": "204",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0204-count-primes/0204-count-primes.java",
           "sha": "d451cb5f8733c68946510f541499579a5a447766",
           "lastSyncedAt": "2026-12-15T17:04:46.732Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "leetcode-solutions/0258-add-digits/",
+      "readmePath": "leetcode-solutions/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "leetcode-solutions/0258-add-digits/0258-add-digits.java",
+          "sha": "d5d71cbbde5c1f10e04905b0fb0707f06487dd2c",
+          "lastSyncedAt": "2026-12-15T17:13:12.389Z"
         }
       ]
     },
