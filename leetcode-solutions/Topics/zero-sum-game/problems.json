@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "zero-sum-game",
+    "name": "Zero-Sum Game",
+    "tagId": "122082"
+  },
+  "updatedAt": "2026-12-15T17:02:06.926Z",
+  "problems": [
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "leetcode-solutions/0877-stone-game/",
+      "readmePath": "leetcode-solutions/0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0877-stone-game.cpp",
+          "path": "leetcode-solutions/0877-stone-game/0877-stone-game.cpp",
+          "sha": "e0f63fda01739144d5f9b8ad2d1ac4bb00577669",
+          "lastSyncedAt": "2026-12-15T17:02:06.926Z"
+        }
+      ]
+    }
+  ]
+}
