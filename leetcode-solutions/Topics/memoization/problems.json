@@ -5,8 +5,28 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-15T17:08:12.852Z",
+  "updatedAt": "2026-12-15T17:10:10.057Z",
   "problems": [
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "leetcode-solutions/0070-climbing-stairs/",
+      "readmePath": "leetcode-solutions/0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0070-climbing-stairs.java",
+          "path": "leetcode-solutions/0070-climbing-stairs/0070-climbing-stairs.java",
+          "sha": "20e10767874b7f5070871b27b0bc8d2bff9ac8ec",
+          "lastSyncedAt": "2026-12-15T17:10:10.057Z"
+        }
+      ]
+    },
     {
       "frontendId": "509",
       "title": "Fibonacci Number",
