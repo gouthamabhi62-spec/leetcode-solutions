@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:13:12.389Z",
+  "updatedAt": "2026-12-15T17:14:35.133Z",
   "problems": [
     {
       "frontendId": "7",
@@ -883,7 +883,7 @@
           "filename": "3024-type-of-triangle.java",
           "path": "leetcode-solutions/3024-type-of-triangle/3024-type-of-triangle.java",
           "sha": "8aef67bd8bf7fe1a7159f4b8d32c3359c41d6cfa",
-          "lastSyncedAt": "2026-12-15T16:37:56.516Z"
+          "lastSyncedAt": "2026-12-15T17:14:35.133Z"
         }
       ]
     },
