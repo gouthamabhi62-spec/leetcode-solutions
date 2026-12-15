@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sliding-window",
+    "name": "Sliding Window",
+    "tagId": "55821"
+  },
+  "updatedAt": "2026-12-15T16:48:50.182Z",
+  "problems": [
+    {
+      "frontendId": "1984",
+      "title": "Minimum Difference Between Highest and Lowest of K Scores",
+      "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+      "problemName": "1984-minimum-difference-between-highest-and-lowest-of-k-scores",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/",
+      "folderPath": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/",
+      "readmePath": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
+          "path": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
+          "sha": "234bf25aa6c2aed7137393ac4ed185337346aae5",
+          "lastSyncedAt": "2026-12-15T16:48:50.182Z"
+        }
+      ]
+    }
+  ]
+}
