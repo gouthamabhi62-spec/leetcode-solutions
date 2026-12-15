@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:01:07.341Z",
+  "updatedAt": "2026-12-15T17:01:36.169Z",
   "problems": [
     {
       "frontendId": "209",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "06970cfd171bb7252ee622126f833460f26a4ce7",
           "lastSyncedAt": "2026-12-15T16:59:37.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "problemName": "0441-arranging-coins",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/arranging-coins/",
+      "folderPath": "leetcode-solutions/0441-arranging-coins/",
+      "readmePath": "leetcode-solutions/0441-arranging-coins/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0441-arranging-coins.java",
+          "path": "leetcode-solutions/0441-arranging-coins/0441-arranging-coins.java",
+          "sha": "1a843550e5766fba5b0105eefde833fd8df4080f",
+          "lastSyncedAt": "2026-12-15T17:01:36.169Z"
         }
       ]
     },
