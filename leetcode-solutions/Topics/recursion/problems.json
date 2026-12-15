@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-15T17:07:03.156Z",
+  "updatedAt": "2026-12-15T17:07:12.581Z",
   "problems": [
     {
       "frontendId": "50",
@@ -144,6 +144,26 @@
           "path": "leetcode-solutions/0342-power-of-four/0342-power-of-four.java",
           "sha": "eb9ab47d221045f91335e9a83640487c8bb23dd8",
           "lastSyncedAt": "2026-12-15T17:06:34.630Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2094",
+      "title": "Finding 3-Digit Even Numbers",
+      "slug": "finding-3-digit-even-numbers",
+      "problemName": "2094-finding-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-3-digit-even-numbers/",
+      "folderPath": "leetcode-solutions/2094-finding-3-digit-even-numbers/",
+      "readmePath": "leetcode-solutions/2094-finding-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2094-finding-3-digit-even-numbers.java",
+          "path": "leetcode-solutions/2094-finding-3-digit-even-numbers/2094-finding-3-digit-even-numbers.java",
+          "sha": "c77e2cefc67e3ddf5b31b022885e7da63fba0cc1",
+          "lastSyncedAt": "2026-12-15T17:07:12.581Z"
         }
       ]
     }
