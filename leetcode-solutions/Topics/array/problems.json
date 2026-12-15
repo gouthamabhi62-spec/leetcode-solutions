@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:58:23.680Z",
+  "updatedAt": "2026-12-15T16:58:41.790Z",
   "problems": [
     {
       "frontendId": "1",
@@ -764,6 +764,26 @@
           "path": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
           "sha": "234bf25aa6c2aed7137393ac4ed185337346aae5",
           "lastSyncedAt": "2026-12-15T16:48:50.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1991",
+      "title": "Find the Middle Index in Array",
+      "slug": "find-the-middle-index-in-array",
+      "problemName": "1991-find-the-middle-index-in-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-middle-index-in-array/",
+      "folderPath": "leetcode-solutions/1991-find-the-middle-index-in-array/",
+      "readmePath": "leetcode-solutions/1991-find-the-middle-index-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1991-find-the-middle-index-in-array.java",
+          "path": "leetcode-solutions/1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
+          "sha": "155b852a459ec0c17f8a78026fc641578cb0edbb",
+          "lastSyncedAt": "2026-12-15T16:58:41.790Z"
         }
       ]
     },
