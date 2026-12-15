@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-15T17:05:53.038Z",
+  "updatedAt": "2026-12-15T17:12:49.029Z",
   "problems": [
     {
       "frontendId": "67",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0067-add-binary/0067-add-binary.java",
           "sha": "4b5a0259fd04655d57c5fc4d036a6a5c150f1820",
           "lastSyncedAt": "2026-12-15T17:05:53.038Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "leetcode-solutions/1929-concatenation-of-array/",
+      "readmePath": "leetcode-solutions/1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1929-concatenation-of-array.java",
+          "path": "leetcode-solutions/1929-concatenation-of-array/1929-concatenation-of-array.java",
+          "sha": "fd66b358f8e7c5a4f22538b9a372e999925606a5",
+          "lastSyncedAt": "2026-12-15T17:12:49.029Z"
         }
       ]
     },
