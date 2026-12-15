@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:46:18.811Z",
+  "updatedAt": "2026-12-15T16:46:53.678Z",
   "problems": [
     {
       "frontendId": "905",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "b1ca121ea21841e00b2fedd912c224eac41ddb7e",
           "lastSyncedAt": "2026-12-15T16:39:06.994Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "leetcode-solutions/0976-largest-perimeter-triangle/",
+      "readmePath": "leetcode-solutions/0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0976-largest-perimeter-triangle.java",
+          "path": "leetcode-solutions/0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.java",
+          "sha": "721f67b3c780c5750a267730a4aa9b9389e27d45",
+          "lastSyncedAt": "2026-12-15T16:46:53.678Z"
         }
       ]
     },
