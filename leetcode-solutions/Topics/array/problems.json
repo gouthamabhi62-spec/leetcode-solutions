@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:03:53.900Z",
+  "updatedAt": "2026-12-15T17:04:04.793Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "leetcode-solutions/0055-jump-game/0055-jump-game.java",
           "sha": "7223ce446ff550e0b2ebed3fd38404fc7d84654d",
           "lastSyncedAt": "2026-12-15T16:45:28.481Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "leetcode-solutions/0066-plus-one/",
+      "readmePath": "leetcode-solutions/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "leetcode-solutions/0066-plus-one/0066-plus-one.java",
+          "sha": "2057288de65468df453ae1a334c85e87c243e67e",
+          "lastSyncedAt": "2026-12-15T17:04:04.793Z"
         }
       ]
     },
