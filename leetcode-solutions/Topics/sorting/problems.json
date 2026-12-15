@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:39:53.510Z",
+  "updatedAt": "2026-12-15T16:46:18.811Z",
   "problems": [
     {
       "frontendId": "905",
@@ -104,6 +104,26 @@
           "path": "leetcode-solutions/2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
           "sha": "d026694729d11043137369ea86936555205d56f3",
           "lastSyncedAt": "2026-12-15T16:38:24.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2578",
+      "title": "Split With Minimum Sum",
+      "slug": "split-with-minimum-sum",
+      "problemName": "2578-split-with-minimum-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-with-minimum-sum/",
+      "folderPath": "leetcode-solutions/2578-split-with-minimum-sum/",
+      "readmePath": "leetcode-solutions/2578-split-with-minimum-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2578-split-with-minimum-sum.java",
+          "path": "leetcode-solutions/2578-split-with-minimum-sum/2578-split-with-minimum-sum.java",
+          "sha": "d3c72eeb24718a47b8ad8bf340d1f3b3fb348ff3",
+          "lastSyncedAt": "2026-12-15T16:46:18.811Z"
         }
       ]
     },
