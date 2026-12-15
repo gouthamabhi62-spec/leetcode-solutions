@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:10:10.057Z",
+  "updatedAt": "2026-12-15T17:11:29.523Z",
   "problems": [
     {
       "frontendId": "7",
@@ -644,6 +644,26 @@
           "path": "leetcode-solutions/1323-maximum-69-number/1323-maximum-69-number.java",
           "sha": "4d93e8f56c902e112287ab4c2e865345f001350e",
           "lastSyncedAt": "2026-12-15T16:49:28.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1822",
+      "title": "Sign of the Product of an Array",
+      "slug": "sign-of-the-product-of-an-array",
+      "problemName": "1822-sign-of-the-product-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sign-of-the-product-of-an-array/",
+      "folderPath": "leetcode-solutions/1822-sign-of-the-product-of-an-array/",
+      "readmePath": "leetcode-solutions/1822-sign-of-the-product-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1822-sign-of-the-product-of-an-array.java",
+          "path": "leetcode-solutions/1822-sign-of-the-product-of-an-array/1822-sign-of-the-product-of-an-array.java",
+          "sha": "f2c6f01796775ec7e3104d35106e4ab1210335c0",
+          "lastSyncedAt": "2026-12-15T17:11:29.523Z"
         }
       ]
     },
