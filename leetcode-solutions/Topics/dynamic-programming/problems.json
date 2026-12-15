@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T16:52:23.574Z",
+  "updatedAt": "2026-12-15T16:52:31.926Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0055-jump-game/0055-jump-game.java",
           "sha": "7223ce446ff550e0b2ebed3fd38404fc7d84654d",
           "lastSyncedAt": "2026-12-15T16:45:28.481Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "problemName": "0118-pascals-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+      "folderPath": "leetcode-solutions/0118-pascals-triangle/",
+      "readmePath": "leetcode-solutions/0118-pascals-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0118-pascals-triangle.java",
+          "path": "leetcode-solutions/0118-pascals-triangle/0118-pascals-triangle.java",
+          "sha": "42ae24a5e675de5853ff040f7d665864494d27a1",
+          "lastSyncedAt": "2026-12-15T16:52:31.926Z"
         }
       ]
     },
