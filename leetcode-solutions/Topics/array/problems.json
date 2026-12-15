@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:12:28.564Z",
+  "updatedAt": "2026-12-15T17:12:37.051Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "leetcode-solutions/0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.java",
           "sha": "721f67b3c780c5750a267730a4aa9b9389e27d45",
           "lastSyncedAt": "2026-12-15T16:46:53.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "leetcode-solutions/0977-squares-of-a-sorted-array/",
+      "readmePath": "leetcode-solutions/0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0977-squares-of-a-sorted-array.java",
+          "path": "leetcode-solutions/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+          "sha": "19d732cf0d0c650dbce308bce54932fe659d4260",
+          "lastSyncedAt": "2026-12-15T17:12:37.051Z"
         }
       ]
     },
