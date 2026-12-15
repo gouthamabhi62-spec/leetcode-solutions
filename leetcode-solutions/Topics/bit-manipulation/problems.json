@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-15T16:40:40.820Z",
+  "problems": [
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "leetcode-solutions/0078-subsets/",
+      "readmePath": "leetcode-solutions/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "leetcode-solutions/0078-subsets/0078-subsets.java",
+          "sha": "4f85fdb42476d912db417a24053a9d870e7622b4",
+          "lastSyncedAt": "2026-12-15T16:40:40.820Z"
+        }
+      ]
+    }
+  ]
+}
