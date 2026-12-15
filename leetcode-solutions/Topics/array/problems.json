@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:52:31.926Z",
+  "updatedAt": "2026-12-15T16:53:06.890Z",
   "problems": [
     {
       "frontendId": "1",
@@ -884,6 +884,26 @@
           "path": "leetcode-solutions/3295-report-spam-message/3295-report-spam-message.java",
           "sha": "d203e0e2f0982e76ff258255b98b92d33d261d92",
           "lastSyncedAt": "2026-12-15T16:44:18.044Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3364",
+      "title": "Minimum Positive Sum Subarray ",
+      "slug": "minimum-positive-sum-subarray",
+      "problemName": "3364-minimum-positive-sum-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-positive-sum-subarray/",
+      "folderPath": "leetcode-solutions/3364-minimum-positive-sum-subarray/",
+      "readmePath": "leetcode-solutions/3364-minimum-positive-sum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3364-minimum-positive-sum-subarray.java",
+          "path": "leetcode-solutions/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
+          "sha": "35be4854011cfb086027896f9593789698a9dd2b",
+          "lastSyncedAt": "2026-12-15T16:53:06.890Z"
         }
       ]
     },
