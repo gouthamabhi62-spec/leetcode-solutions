@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T16:39:18.131Z",
+  "updatedAt": "2026-12-15T16:39:27.475Z",
   "problems": [
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "leetcode-solutions/0283-move-zeroes/",
+      "readmePath": "leetcode-solutions/0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0283-move-zeroes.java",
+          "path": "leetcode-solutions/0283-move-zeroes/0283-move-zeroes.java",
+          "sha": "900460e120ebf5ba376792068a6622e2e6d630c7",
+          "lastSyncedAt": "2026-12-15T16:39:27.475Z"
+        }
+      ]
+    },
     {
       "frontendId": "905",
       "title": "Sort Array By Parity",
