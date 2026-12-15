@@ -5,7 +5,7 @@
     "name": "Pigeonhole Principle",
     "tagId": "87235"
   },
-  "updatedAt": "2026-12-15T16:49:56.745Z",
+  "updatedAt": "2026-12-15T17:01:46.141Z",
   "problems": [
     {
       "frontendId": "164",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0164-maximum-gap/0164-maximum-gap.java",
           "sha": "34bfcf52de5655b4fc748f426b4ca34818cb6c80",
           "lastSyncedAt": "2026-12-15T16:49:56.745Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "leetcode-solutions/0287-find-the-duplicate-number/",
+      "readmePath": "leetcode-solutions/0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0287-find-the-duplicate-number.java",
+          "path": "leetcode-solutions/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
+          "sha": "43a198a4b2619e84b9e5ba434e47e5b741c58108",
+          "lastSyncedAt": "2026-12-15T17:01:46.141Z"
         }
       ]
     }
