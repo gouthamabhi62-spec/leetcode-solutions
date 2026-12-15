@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T17:07:36.773Z",
+  "updatedAt": "2026-12-15T17:07:52.154Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "73d889e3f6cd2134f2943ff684c0e49b8bd6ec68",
           "lastSyncedAt": "2026-12-15T16:54:38.453Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "problemName": "0012-integer-to-roman",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+      "folderPath": "leetcode-solutions/0012-integer-to-roman/",
+      "readmePath": "leetcode-solutions/0012-integer-to-roman/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0012-integer-to-roman.cpp",
+          "path": "leetcode-solutions/0012-integer-to-roman/0012-integer-to-roman.cpp",
+          "sha": "36f2bcdd9763b146f1326421046c7daf778f0bdf",
+          "lastSyncedAt": "2026-12-15T17:07:52.154Z"
         }
       ]
     },
