@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:20:04.291Z",
+  "updatedAt": "2026-12-15T17:20:33.060Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1183,7 +1183,7 @@
           "filename": "1200-minimum-absolute-difference.java",
           "path": "leetcode-solutions/1200-minimum-absolute-difference/1200-minimum-absolute-difference.java",
           "sha": "91981355374ba9431931521304dd6dab86bb839a",
-          "lastSyncedAt": "2026-12-15T16:48:40.875Z"
+          "lastSyncedAt": "2026-12-15T17:20:33.060Z"
         }
       ]
     },
