@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:16:35.288Z",
+  "updatedAt": "2026-12-15T17:18:25.909Z",
   "problems": [
     {
       "frontendId": "7",
@@ -383,7 +383,7 @@
           "filename": "0279-perfect-squares.java",
           "path": "leetcode-solutions/0279-perfect-squares/0279-perfect-squares.java",
           "sha": "132fb71afa7238617eafb0f0f738ebae14e90be2",
-          "lastSyncedAt": "2026-12-15T16:44:34.605Z"
+          "lastSyncedAt": "2026-12-15T17:18:25.909Z"
         }
       ]
     },
