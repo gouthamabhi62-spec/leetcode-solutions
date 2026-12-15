@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:02:06.926Z",
+  "updatedAt": "2026-12-15T17:03:13.102Z",
   "problems": [
     {
       "frontendId": "89",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0292-nim-game/0292-nim-game.java",
           "sha": "b8893eb50f66054fbc21d8094bce2a7b707e2cf2",
           "lastSyncedAt": "2026-12-15T16:47:17.126Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "leetcode-solutions/0367-valid-perfect-square/",
+      "readmePath": "leetcode-solutions/0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0367-valid-perfect-square.java",
+          "path": "leetcode-solutions/0367-valid-perfect-square/0367-valid-perfect-square.java",
+          "sha": "d62ca3074bc37ee79aa0043369432844bf729efa",
+          "lastSyncedAt": "2026-12-15T17:03:13.102Z"
         }
       ]
     },
