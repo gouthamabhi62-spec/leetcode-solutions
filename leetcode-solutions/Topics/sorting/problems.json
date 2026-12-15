@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:48:50.182Z",
+  "updatedAt": "2026-12-15T16:49:02.099Z",
   "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "leetcode-solutions/0561-array-partition/",
+      "readmePath": "leetcode-solutions/0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0561-array-partition.java",
+          "path": "leetcode-solutions/0561-array-partition/0561-array-partition.java",
+          "sha": "4488dab231ec4d53dd7aaef7d211ccf1b65f0a6e",
+          "lastSyncedAt": "2026-12-15T16:49:02.099Z"
+        }
+      ]
+    },
     {
       "frontendId": "905",
       "title": "Sort Array By Parity",
