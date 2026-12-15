@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-12-15T16:46:00.190Z",
+  "problems": [
+    {
+      "frontendId": "2643",
+      "title": "Row With Maximum Ones",
+      "slug": "row-with-maximum-ones",
+      "problemName": "2643-row-with-maximum-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/row-with-maximum-ones/",
+      "folderPath": "leetcode-solutions/2643-row-with-maximum-ones/",
+      "readmePath": "leetcode-solutions/2643-row-with-maximum-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2643-row-with-maximum-ones.java",
+          "path": "leetcode-solutions/2643-row-with-maximum-ones/2643-row-with-maximum-ones.java",
+          "sha": "81e9fbec434e48fd7f2b569a7d9b9bfc0fe05188",
+          "lastSyncedAt": "2026-12-15T16:46:00.190Z"
+        }
+      ]
+    }
+  ]
+}
