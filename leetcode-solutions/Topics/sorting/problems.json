@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T17:09:44.357Z",
+  "updatedAt": "2026-12-15T17:10:01.542Z",
   "problems": [
     {
       "frontendId": "164",
@@ -224,6 +224,26 @@
           "path": "leetcode-solutions/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "86aba5e965040cf8931c348b0191eba5a5a048ea",
           "lastSyncedAt": "2026-12-15T16:52:12.656Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "747",
+      "title": "Largest Number At Least Twice of Others",
+      "slug": "largest-number-at-least-twice-of-others",
+      "problemName": "0747-largest-number-at-least-twice-of-others",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
+      "folderPath": "leetcode-solutions/0747-largest-number-at-least-twice-of-others/",
+      "readmePath": "leetcode-solutions/0747-largest-number-at-least-twice-of-others/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0747-largest-number-at-least-twice-of-others.java",
+          "path": "leetcode-solutions/0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.java",
+          "sha": "20eac182d4e922dc151fd7c00d9d71042a52f974",
+          "lastSyncedAt": "2026-12-15T17:10:01.542Z"
         }
       ]
     },
