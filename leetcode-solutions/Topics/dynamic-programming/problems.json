@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T16:40:25.121Z",
+  "updatedAt": "2026-12-15T16:41:17.891Z",
   "problems": [
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "leetcode-solutions/0005-longest-palindromic-substring/",
+      "readmePath": "leetcode-solutions/0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0005-longest-palindromic-substring.java",
+          "path": "leetcode-solutions/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
+          "sha": "a11b9b3a8457577339f7bfd6a8fa762a4c45a63d",
+          "lastSyncedAt": "2026-12-15T16:41:17.891Z"
+        }
+      ]
+    },
     {
       "frontendId": "53",
       "title": "Maximum Subarray",
