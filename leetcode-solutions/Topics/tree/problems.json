@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-15T16:56:13.612Z",
+  "updatedAt": "2026-12-15T16:56:54.875Z",
   "problems": [
     {
       "frontendId": "144",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.java",
           "sha": "afc1bb1abb06b1622c26fb9cdaca206c4874e3e5",
           "lastSyncedAt": "2026-12-15T16:56:13.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "problemName": "0145-binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+      "folderPath": "leetcode-solutions/0145-binary-tree-postorder-traversal/",
+      "readmePath": "leetcode-solutions/0145-binary-tree-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0145-binary-tree-postorder-traversal.java",
+          "path": "leetcode-solutions/0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.java",
+          "sha": "13deb5d80dddfcf7e3d53123f3e7fb0391c058ec",
+          "lastSyncedAt": "2026-12-15T16:56:54.875Z"
         }
       ]
     }
