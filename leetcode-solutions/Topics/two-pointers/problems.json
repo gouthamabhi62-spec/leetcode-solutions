@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T16:41:33.615Z",
+  "updatedAt": "2026-12-15T16:41:46.288Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "a11b9b3a8457577339f7bfd6a8fa762a4c45a63d",
           "lastSyncedAt": "2026-12-15T16:41:17.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "leetcode-solutions/0125-valid-palindrome/",
+      "readmePath": "leetcode-solutions/0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0125-valid-palindrome.java",
+          "path": "leetcode-solutions/0125-valid-palindrome/0125-valid-palindrome.java",
+          "sha": "c08f858d68e4cfe57ed1f750079a3c1a63e12929",
+          "lastSyncedAt": "2026-12-15T16:41:46.288Z"
         }
       ]
     },
