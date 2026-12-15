@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T16:54:38.453Z",
+  "updatedAt": "2026-12-15T16:54:48.277Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
           "sha": "9bcc129d86f52f8069dce3828b35a0015622e996",
           "lastSyncedAt": "2026-12-15T16:54:17.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "problemName": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "folderPath": "leetcode-solutions/1456-maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "readmePath": "leetcode-solutions/1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.java",
+          "path": "leetcode-solutions/1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.java",
+          "sha": "c86bda44a8ddcabdcac345883be1422e0e09624a",
+          "lastSyncedAt": "2026-12-15T16:54:48.277Z"
         }
       ]
     },
