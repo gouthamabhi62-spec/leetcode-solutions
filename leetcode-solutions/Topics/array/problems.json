@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:41:07.061Z",
+  "updatedAt": "2026-12-15T16:41:33.615Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "leetcode-solutions/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
           "sha": "b1ca121ea21841e00b2fedd912c224eac41ddb7e",
           "lastSyncedAt": "2026-12-15T16:39:06.994Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "leetcode-solutions/0942-di-string-match/",
+      "readmePath": "leetcode-solutions/0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0942-di-string-match.java",
+          "path": "leetcode-solutions/0942-di-string-match/0942-di-string-match.java",
+          "sha": "8975741fe51512f1ed1febf2dceb877ebc5e58ba",
+          "lastSyncedAt": "2026-12-15T16:41:33.615Z"
         }
       ]
     },
