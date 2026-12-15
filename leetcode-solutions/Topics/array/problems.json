@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:57:53.808Z",
+  "updatedAt": "2026-12-15T16:58:15.198Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0001-two-sum/0001-two-sum.cpp",
           "sha": "bbbe6ac9a145fd0144908068be122516874778d3",
           "lastSyncedAt": "2026-12-15T16:36:41.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "leetcode-solutions/0027-remove-element/",
+      "readmePath": "leetcode-solutions/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0027-remove-element.java",
+          "path": "leetcode-solutions/0027-remove-element/0027-remove-element.java",
+          "sha": "12180c892b79361466b3fedd9f97f3239e1db37c",
+          "lastSyncedAt": "2026-12-15T16:58:15.198Z"
         }
       ]
     },
