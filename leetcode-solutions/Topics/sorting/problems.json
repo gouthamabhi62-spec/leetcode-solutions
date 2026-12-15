@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:38:59.167Z",
+  "updatedAt": "2026-12-15T16:39:06.994Z",
   "problems": [
+    {
+      "frontendId": "922",
+      "title": "Sort Array By Parity II",
+      "slug": "sort-array-by-parity-ii",
+      "problemName": "0922-sort-array-by-parity-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity-ii/",
+      "folderPath": "leetcode-solutions/0922-sort-array-by-parity-ii/",
+      "readmePath": "leetcode-solutions/0922-sort-array-by-parity-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0922-sort-array-by-parity-ii.java",
+          "path": "leetcode-solutions/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.java",
+          "sha": "b1ca121ea21841e00b2fedd912c224eac41ddb7e",
+          "lastSyncedAt": "2026-12-15T16:39:06.994Z"
+        }
+      ]
+    },
     {
       "frontendId": "1096",
       "title": "Brace Expansion II",
