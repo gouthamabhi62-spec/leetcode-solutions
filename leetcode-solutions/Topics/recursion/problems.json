@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-15T17:07:12.581Z",
+  "updatedAt": "2026-12-15T17:07:36.773Z",
   "problems": [
     {
       "frontendId": "50",
@@ -164,6 +164,26 @@
           "path": "leetcode-solutions/2094-finding-3-digit-even-numbers/2094-finding-3-digit-even-numbers.java",
           "sha": "c77e2cefc67e3ddf5b31b022885e7da63fba0cc1",
           "lastSyncedAt": "2026-12-15T17:07:12.581Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "leetcode-solutions/3483-unique-3-digit-even-numbers/",
+      "readmePath": "leetcode-solutions/3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3483-unique-3-digit-even-numbers.java",
+          "path": "leetcode-solutions/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.java",
+          "sha": "b161f3915a899332da107f295791c4e4a88aee8c",
+          "lastSyncedAt": "2026-12-15T17:07:36.773Z"
         }
       ]
     }
