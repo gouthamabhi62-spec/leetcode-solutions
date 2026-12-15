@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:46:18.811Z",
+  "updatedAt": "2026-12-15T16:46:30.679Z",
   "problems": [
     {
       "frontendId": "89",
@@ -84,6 +84,26 @@
           "path": "leetcode-solutions/0728-self-dividing-numbers/0728-self-dividing-numbers.java",
           "sha": "49a0ec71c6e3ed2e1dee7584e511a4cb5af55b0c",
           "lastSyncedAt": "2026-12-15T16:45:47.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1185",
+      "title": "Day of the Week",
+      "slug": "day-of-the-week",
+      "problemName": "1185-day-of-the-week",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/day-of-the-week/",
+      "folderPath": "leetcode-solutions/1185-day-of-the-week/",
+      "readmePath": "leetcode-solutions/1185-day-of-the-week/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1185-day-of-the-week.java",
+          "path": "leetcode-solutions/1185-day-of-the-week/1185-day-of-the-week.java",
+          "sha": "18e98b9e7836b9eb5d0e11fc61ff06bfdf32b994",
+          "lastSyncedAt": "2026-12-15T16:46:30.679Z"
         }
       ]
     },
