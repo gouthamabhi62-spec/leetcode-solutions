@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:12:58.274Z",
+  "updatedAt": "2026-12-15T17:14:15.844Z",
   "problems": [
     {
       "frontendId": "4",
@@ -383,7 +383,7 @@
           "filename": "0744-find-smallest-letter-greater-than-target.java",
           "path": "leetcode-solutions/0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "3039866c32470e7a7a7d32c268f06dbaddce2985",
-          "lastSyncedAt": "2026-12-15T16:37:24.967Z"
+          "lastSyncedAt": "2026-12-15T17:14:15.844Z"
         }
       ]
     },
