@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-15T16:53:50.755Z",
+  "updatedAt": "2026-12-15T16:57:53.808Z",
   "problems": [
     {
       "frontendId": "78",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0089-gray-code/0089-gray-code.java",
           "sha": "9ed03adcbbcf178750fe4064dca6397331a5b8b3",
           "lastSyncedAt": "2026-12-15T16:45:04.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "leetcode-solutions/0136-single-number/",
+      "readmePath": "leetcode-solutions/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0136-single-number.java",
+          "path": "leetcode-solutions/0136-single-number/0136-single-number.java",
+          "sha": "dfc7c0511974d812ed759817ff3dff9de90f3387",
+          "lastSyncedAt": "2026-12-15T16:57:53.808Z"
         }
       ]
     },
