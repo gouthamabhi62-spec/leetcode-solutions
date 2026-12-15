@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:42:06.406Z",
+  "updatedAt": "2026-12-15T16:42:36.464Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "leetcode-solutions/0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "3039866c32470e7a7a7d32c268f06dbaddce2985",
           "lastSyncedAt": "2026-12-15T16:37:24.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "746",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "problemName": "0746-min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "folderPath": "leetcode-solutions/0746-min-cost-climbing-stairs/",
+      "readmePath": "leetcode-solutions/0746-min-cost-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0746-min-cost-climbing-stairs.java",
+          "path": "leetcode-solutions/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.java",
+          "sha": "2912f58b7093139361b58031c37c3530452d36c4",
+          "lastSyncedAt": "2026-12-15T16:42:36.464Z"
         }
       ]
     },
