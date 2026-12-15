@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:58:52.290Z",
+  "updatedAt": "2026-12-15T16:59:27.272Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "leetcode-solutions/0119-pascals-triangle-ii/0119-pascals-triangle-ii.java",
           "sha": "82703d85b4adc6ca10ec2d934834a76208249a92",
           "lastSyncedAt": "2026-12-15T16:52:23.574Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "problemName": "0121-best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "folderPath": "leetcode-solutions/0121-best-time-to-buy-and-sell-stock/",
+      "readmePath": "leetcode-solutions/0121-best-time-to-buy-and-sell-stock/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0121-best-time-to-buy-and-sell-stock.java",
+          "path": "leetcode-solutions/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
+          "sha": "49c485359323390df81c3270c7fbf75d605d2369",
+          "lastSyncedAt": "2026-12-15T16:59:27.272Z"
         }
       ]
     },
