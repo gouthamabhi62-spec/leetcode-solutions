@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T17:05:29.571Z",
+  "updatedAt": "2026-12-15T17:05:42.503Z",
   "problems": [
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "leetcode-solutions/0029-divide-two-integers/",
+      "readmePath": "leetcode-solutions/0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0029-divide-two-integers.java",
+          "path": "leetcode-solutions/0029-divide-two-integers/0029-divide-two-integers.java",
+          "sha": "3f2abd5e9bc8da54d3a9b116a5e89ffe1e0f83ba",
+          "lastSyncedAt": "2026-12-15T17:05:42.503Z"
+        }
+      ]
+    },
     {
       "frontendId": "50",
       "title": "Pow(x, n)",
