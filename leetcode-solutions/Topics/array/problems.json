@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:55:09.212Z",
+  "updatedAt": "2026-12-15T16:55:23.196Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "leetcode-solutions/0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.java",
           "sha": "86aba5e965040cf8931c348b0191eba5a5a048ea",
           "lastSyncedAt": "2026-12-15T16:52:12.656Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "leetcode-solutions/0643-maximum-average-subarray-i/",
+      "readmePath": "leetcode-solutions/0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0643-maximum-average-subarray-i.java",
+          "path": "leetcode-solutions/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+          "sha": "d14bed9fe150902f7947394caed5ebc1c8cd6576",
+          "lastSyncedAt": "2026-12-15T16:55:23.196Z"
         }
       ]
     },
