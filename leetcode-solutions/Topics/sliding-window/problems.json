@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T16:54:17.109Z",
+  "updatedAt": "2026-12-15T16:54:27.039Z",
   "problems": [
+    {
+      "frontendId": "413",
+      "title": "Arithmetic Slices",
+      "slug": "arithmetic-slices",
+      "problemName": "0413-arithmetic-slices",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/arithmetic-slices/",
+      "folderPath": "leetcode-solutions/0413-arithmetic-slices/",
+      "readmePath": "leetcode-solutions/0413-arithmetic-slices/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0413-arithmetic-slices.java",
+          "path": "leetcode-solutions/0413-arithmetic-slices/0413-arithmetic-slices.java",
+          "sha": "75f3a3eaf50bad1ade41165ae0fa31947aa6b845",
+          "lastSyncedAt": "2026-12-15T16:54:27.039Z"
+        }
+      ]
+    },
     {
       "frontendId": "438",
       "title": "Find All Anagrams in a String",
