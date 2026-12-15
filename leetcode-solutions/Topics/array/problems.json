@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:20:38.688Z",
+  "updatedAt": "2026-12-15T17:20:46.976Z",
   "problems": [
     {
       "frontendId": "1",
@@ -763,7 +763,7 @@
           "filename": "0561-array-partition.java",
           "path": "leetcode-solutions/0561-array-partition/0561-array-partition.java",
           "sha": "4488dab231ec4d53dd7aaef7d211ccf1b65f0a6e",
-          "lastSyncedAt": "2026-12-15T16:49:02.099Z"
+          "lastSyncedAt": "2026-12-15T17:20:46.976Z"
         }
       ]
     },
