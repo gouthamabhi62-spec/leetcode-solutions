@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:46:53.678Z",
+  "updatedAt": "2026-12-15T16:47:55.796Z",
   "problems": [
     {
       "frontendId": "905",
@@ -224,6 +224,26 @@
           "path": "leetcode-solutions/3024-type-of-triangle/3024-type-of-triangle.java",
           "sha": "8aef67bd8bf7fe1a7159f4b8d32c3359c41d6cfa",
           "lastSyncedAt": "2026-12-15T16:37:56.516Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3684",
+      "title": "Maximize Sum of At Most K Distinct Elements",
+      "slug": "maximize-sum-of-at-most-k-distinct-elements",
+      "problemName": "3684-maximize-sum-of-at-most-k-distinct-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-at-most-k-distinct-elements/",
+      "folderPath": "leetcode-solutions/3684-maximize-sum-of-at-most-k-distinct-elements/",
+      "readmePath": "leetcode-solutions/3684-maximize-sum-of-at-most-k-distinct-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3684-maximize-sum-of-at-most-k-distinct-elements.java",
+          "path": "leetcode-solutions/3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.java",
+          "sha": "0d8270157f2cc318429d54203287e6e929324754",
+          "lastSyncedAt": "2026-12-15T16:47:55.796Z"
         }
       ]
     }
