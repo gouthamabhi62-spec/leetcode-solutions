@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-15T17:06:54.762Z",
+  "updatedAt": "2026-12-15T17:07:03.156Z",
   "problems": [
     {
       "frontendId": "83",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0141-linked-list-cycle/0141-linked-list-cycle.java",
           "sha": "a8bc3298546bc77792e33b17a51eb4ea8df87ed8",
           "lastSyncedAt": "2026-12-15T16:57:36.776Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "problemName": "0203-remove-linked-list-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-linked-list-elements/",
+      "folderPath": "leetcode-solutions/0203-remove-linked-list-elements/",
+      "readmePath": "leetcode-solutions/0203-remove-linked-list-elements/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0203-remove-linked-list-elements.cpp",
+          "path": "leetcode-solutions/0203-remove-linked-list-elements/0203-remove-linked-list-elements.cpp",
+          "sha": "1f452e7f6e0a052b8570a6d7e4083caf2d033544",
+          "lastSyncedAt": "2026-12-15T17:07:03.156Z"
         }
       ]
     },
