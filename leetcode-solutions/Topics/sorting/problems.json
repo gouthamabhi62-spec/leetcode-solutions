@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:38:48.873Z",
+  "updatedAt": "2026-12-15T16:38:59.167Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "904b1bd31d82bb0ca1b40523189109fb243527f3",
           "lastSyncedAt": "2026-12-15T16:36:47.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2164",
+      "title": "Sort Even and Odd Indices Independently",
+      "slug": "sort-even-and-odd-indices-independently",
+      "problemName": "2164-sort-even-and-odd-indices-independently",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-even-and-odd-indices-independently/",
+      "folderPath": "leetcode-solutions/2164-sort-even-and-odd-indices-independently/",
+      "readmePath": "leetcode-solutions/2164-sort-even-and-odd-indices-independently/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2164-sort-even-and-odd-indices-independently.java",
+          "path": "leetcode-solutions/2164-sort-even-and-odd-indices-independently/2164-sort-even-and-odd-indices-independently.java",
+          "sha": "dbf82743c41b05a47ff38343f682d130356c113a",
+          "lastSyncedAt": "2026-12-15T16:38:59.167Z"
         }
       ]
     },
