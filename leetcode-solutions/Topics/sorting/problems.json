@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:52:12.656Z",
+  "updatedAt": "2026-12-15T16:55:53.118Z",
   "problems": [
     {
       "frontendId": "164",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
           "sha": "6570fef0bd745300110818f73aa2562f25461d27",
           "lastSyncedAt": "2026-12-15T16:51:36.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "leetcode-solutions/0242-valid-anagram/",
+      "readmePath": "leetcode-solutions/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "leetcode-solutions/0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "87248d98e7b6080e8658179579606bf05a5075bd",
+          "lastSyncedAt": "2026-12-15T16:55:53.118Z"
         }
       ]
     },
