@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T16:55:23.196Z",
+  "updatedAt": "2026-12-15T16:55:32.422Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "73d889e3f6cd2134f2943ff684c0e49b8bd6ec68",
           "lastSyncedAt": "2026-12-15T16:54:38.453Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "leetcode-solutions/0209-minimum-size-subarray-sum/",
+      "readmePath": "leetcode-solutions/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0209-minimum-size-subarray-sum.java",
+          "path": "leetcode-solutions/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
+          "sha": "a2d0bc5829f9ccf702a141378cd4dc2cd084e218",
+          "lastSyncedAt": "2026-12-15T16:55:32.422Z"
         }
       ]
     },
