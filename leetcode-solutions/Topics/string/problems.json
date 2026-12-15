@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T17:17:32.057Z",
+  "updatedAt": "2026-12-15T17:17:47.387Z",
   "problems": [
     {
       "frontendId": "3",
@@ -383,7 +383,7 @@
           "filename": "0856-score-of-parentheses.java",
           "path": "leetcode-solutions/0856-score-of-parentheses/0856-score-of-parentheses.java",
           "sha": "94a21f041049f5841e82e28fe237460d92d0e06a",
-          "lastSyncedAt": "2026-12-15T16:42:55.729Z"
+          "lastSyncedAt": "2026-12-15T17:17:47.387Z"
         }
       ]
     },
