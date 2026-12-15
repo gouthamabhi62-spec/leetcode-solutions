@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:14:53.850Z",
+  "updatedAt": "2026-12-15T17:15:04.108Z",
   "problems": [
     {
       "frontendId": "4",
@@ -483,7 +483,7 @@
           "filename": "2824-count-pairs-whose-sum-is-less-than-target.java",
           "path": "leetcode-solutions/2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.java",
           "sha": "13c3bd3376336ed4c240cf805e02922884f0abd0",
-          "lastSyncedAt": "2026-12-15T16:38:37.498Z"
+          "lastSyncedAt": "2026-12-15T17:15:04.108Z"
         }
       ]
     }
