@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-15T16:59:27.272Z",
+  "updatedAt": "2026-12-15T17:02:06.926Z",
   "problems": [
     {
       "frontendId": "5",
@@ -264,6 +264,26 @@
           "path": "leetcode-solutions/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.java",
           "sha": "2912f58b7093139361b58031c37c3530452d36c4",
           "lastSyncedAt": "2026-12-15T16:42:36.464Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "leetcode-solutions/0877-stone-game/",
+      "readmePath": "leetcode-solutions/0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0877-stone-game.cpp",
+          "path": "leetcode-solutions/0877-stone-game/0877-stone-game.cpp",
+          "sha": "e0f63fda01739144d5f9b8ad2d1ac4bb00577669",
+          "lastSyncedAt": "2026-12-15T17:02:06.926Z"
         }
       ]
     }
