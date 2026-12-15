@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:36:47.639Z",
+  "updatedAt": "2026-12-15T16:37:56.516Z",
   "problems": [
     {
       "frontendId": "1096",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/1096-brace-expansion-ii/1096-brace-expansion-ii.java",
           "sha": "904b1bd31d82bb0ca1b40523189109fb243527f3",
           "lastSyncedAt": "2026-12-15T16:36:47.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3024",
+      "title": "Type of Triangle",
+      "slug": "type-of-triangle",
+      "problemName": "3024-type-of-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/type-of-triangle/",
+      "folderPath": "leetcode-solutions/3024-type-of-triangle/",
+      "readmePath": "leetcode-solutions/3024-type-of-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3024-type-of-triangle.java",
+          "path": "leetcode-solutions/3024-type-of-triangle/3024-type-of-triangle.java",
+          "sha": "8aef67bd8bf7fe1a7159f4b8d32c3359c41d6cfa",
+          "lastSyncedAt": "2026-12-15T16:37:56.516Z"
         }
       ]
     }
