@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T17:02:47.134Z",
+  "updatedAt": "2026-12-15T17:02:58.352Z",
   "problems": [
     {
       "frontendId": "167",
@@ -104,6 +104,26 @@
           "path": "leetcode-solutions/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "06970cfd171bb7252ee622126f833460f26a4ce7",
           "lastSyncedAt": "2026-12-15T16:59:37.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "374",
+      "title": "Guess Number Higher or Lower",
+      "slug": "guess-number-higher-or-lower",
+      "problemName": "0374-guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+      "folderPath": "leetcode-solutions/0374-guess-number-higher-or-lower/",
+      "readmePath": "leetcode-solutions/0374-guess-number-higher-or-lower/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0374-guess-number-higher-or-lower.java",
+          "path": "leetcode-solutions/0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
+          "sha": "29ad6fcb41d4fcd0930a24f4444194650ceef1a9",
+          "lastSyncedAt": "2026-12-15T17:02:58.352Z"
         }
       ]
     },
