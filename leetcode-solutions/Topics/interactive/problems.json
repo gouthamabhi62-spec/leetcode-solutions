@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "interactive",
+    "name": "Interactive",
+    "tagId": "61059"
+  },
+  "updatedAt": "2026-12-15T17:02:58.352Z",
+  "problems": [
+    {
+      "frontendId": "374",
+      "title": "Guess Number Higher or Lower",
+      "slug": "guess-number-higher-or-lower",
+      "problemName": "0374-guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+      "folderPath": "leetcode-solutions/0374-guess-number-higher-or-lower/",
+      "readmePath": "leetcode-solutions/0374-guess-number-higher-or-lower/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0374-guess-number-higher-or-lower.java",
+          "path": "leetcode-solutions/0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
+          "sha": "29ad6fcb41d4fcd0930a24f4444194650ceef1a9",
+          "lastSyncedAt": "2026-12-15T17:02:58.352Z"
+        }
+      ]
+    }
+  ]
+}
