@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:37:24.967Z",
+  "updatedAt": "2026-12-15T16:37:35.680Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/1089-duplicate-zeros/1089-duplicate-zeros.java",
           "sha": "f3d3d524198b7bdca9f0475d287439f36b8c3196",
           "lastSyncedAt": "2026-12-15T16:37:14.107Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3151",
+      "title": "Special Array I",
+      "slug": "special-array-i",
+      "problemName": "3151-special-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/special-array-i/",
+      "folderPath": "leetcode-solutions/3151-special-array-i/",
+      "readmePath": "leetcode-solutions/3151-special-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3151-special-array-i.java",
+          "path": "leetcode-solutions/3151-special-array-i/3151-special-array-i.java",
+          "sha": "d25b87b295ea50fce0f8e7b0dbda69e1ea53309b",
+          "lastSyncedAt": "2026-12-15T16:37:35.680Z"
         }
       ]
     }
