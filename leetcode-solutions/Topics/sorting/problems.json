@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T16:56:44.922Z",
+  "updatedAt": "2026-12-15T16:58:52.290Z",
   "problems": [
     {
       "frontendId": "164",
@@ -264,6 +264,26 @@
           "path": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
           "sha": "234bf25aa6c2aed7137393ac4ed185337346aae5",
           "lastSyncedAt": "2026-12-15T16:48:50.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "leetcode-solutions/2089-find-target-indices-after-sorting-array/",
+      "readmePath": "leetcode-solutions/2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2089-find-target-indices-after-sorting-array.java",
+          "path": "leetcode-solutions/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
+          "sha": "f59005f188e2a226caf03b7033a35d2f5ca3008d",
+          "lastSyncedAt": "2026-12-15T16:58:52.290Z"
         }
       ]
     },
