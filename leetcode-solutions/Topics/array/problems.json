@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:46:53.678Z",
+  "updatedAt": "2026-12-15T16:47:46.771Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "leetcode-solutions/1089-duplicate-zeros/1089-duplicate-zeros.java",
           "sha": "f3d3d524198b7bdca9f0475d287439f36b8c3196",
           "lastSyncedAt": "2026-12-15T16:37:14.107Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2078",
+      "title": "Two Furthest Houses With Different Colors",
+      "slug": "two-furthest-houses-with-different-colors",
+      "problemName": "2078-two-furthest-houses-with-different-colors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-furthest-houses-with-different-colors/",
+      "folderPath": "leetcode-solutions/2078-two-furthest-houses-with-different-colors/",
+      "readmePath": "leetcode-solutions/2078-two-furthest-houses-with-different-colors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2078-two-furthest-houses-with-different-colors.java",
+          "path": "leetcode-solutions/2078-two-furthest-houses-with-different-colors/2078-two-furthest-houses-with-different-colors.java",
+          "sha": "711787feb71d56933215886a02f5faae89bd46cf",
+          "lastSyncedAt": "2026-12-15T16:47:46.771Z"
         }
       ]
     },
