@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:57:21.916Z",
+  "updatedAt": "2026-12-15T16:58:04.127Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "a11b9b3a8457577339f7bfd6a8fa762a4c45a63d",
           "lastSyncedAt": "2026-12-15T16:41:17.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "leetcode-solutions/0020-valid-parentheses/",
+      "readmePath": "leetcode-solutions/0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0020-valid-parentheses.java",
+          "path": "leetcode-solutions/0020-valid-parentheses/0020-valid-parentheses.java",
+          "sha": "7e20be5b1b6e70169e6cdb326eb88aa7154acddb",
+          "lastSyncedAt": "2026-12-15T16:58:04.127Z"
         }
       ]
     },
