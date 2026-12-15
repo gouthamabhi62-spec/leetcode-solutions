@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:20:56.853Z",
+  "updatedAt": "2026-12-15T17:21:10.227Z",
   "problems": [
     {
       "frontendId": "1",
@@ -943,7 +943,7 @@
           "filename": "0860-lemonade-change.java",
           "path": "leetcode-solutions/0860-lemonade-change/0860-lemonade-change.java",
           "sha": "1b4d8d4e02a8a5c33ef8b1ae00bfafa497c340de",
-          "lastSyncedAt": "2026-12-15T16:49:37.055Z"
+          "lastSyncedAt": "2026-12-15T17:21:10.227Z"
         }
       ]
     },
