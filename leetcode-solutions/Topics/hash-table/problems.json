@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T17:01:07.341Z",
+  "updatedAt": "2026-12-15T17:01:24.597Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "leetcode-solutions/3718-smallest-missing-multiple-of-k/3718-smallest-missing-multiple-of-k.java",
           "sha": "b006bbfac2db571c545fd0d90f96c1e2f7e6dd63",
           "lastSyncedAt": "2026-12-15T16:56:05.595Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "leetcode-solutions/3731-find-missing-elements/",
+      "readmePath": "leetcode-solutions/3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3731-find-missing-elements.java",
+          "path": "leetcode-solutions/3731-find-missing-elements/3731-find-missing-elements.java",
+          "sha": "c9b413b772c9918cf7d445f37ee0c79653fb6965",
+          "lastSyncedAt": "2026-12-15T17:01:24.597Z"
         }
       ]
     }
