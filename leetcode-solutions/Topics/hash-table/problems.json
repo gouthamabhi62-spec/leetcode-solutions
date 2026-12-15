@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T16:54:38.453Z",
+  "updatedAt": "2026-12-15T16:54:55.958Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "leetcode-solutions/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
           "sha": "9bcc129d86f52f8069dce3828b35a0015622e996",
           "lastSyncedAt": "2026-12-15T16:54:17.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "930",
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "problemName": "0930-binary-subarrays-with-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "folderPath": "leetcode-solutions/0930-binary-subarrays-with-sum/",
+      "readmePath": "leetcode-solutions/0930-binary-subarrays-with-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0930-binary-subarrays-with-sum.java",
+          "path": "leetcode-solutions/0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.java",
+          "sha": "841689d053e327d0bce36bbf9f81d232c3c18a4f",
+          "lastSyncedAt": "2026-12-15T16:54:55.958Z"
         }
       ]
     },
