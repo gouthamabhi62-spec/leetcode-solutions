@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:00:52.392Z",
+  "updatedAt": "2026-12-15T17:01:07.341Z",
   "problems": [
     {
       "frontendId": "1",
@@ -824,6 +824,26 @@
           "path": "leetcode-solutions/1200-minimum-absolute-difference/1200-minimum-absolute-difference.java",
           "sha": "91981355374ba9431931521304dd6dab86bb839a",
           "lastSyncedAt": "2026-12-15T16:48:40.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1346",
+      "title": "Check If N and Its Double Exist",
+      "slug": "check-if-n-and-its-double-exist",
+      "problemName": "1346-check-if-n-and-its-double-exist",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-n-and-its-double-exist/",
+      "folderPath": "leetcode-solutions/1346-check-if-n-and-its-double-exist/",
+      "readmePath": "leetcode-solutions/1346-check-if-n-and-its-double-exist/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1346-check-if-n-and-its-double-exist.java",
+          "path": "leetcode-solutions/1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java",
+          "sha": "a798e21cf7d997b7c5262cf5f1655d1499f1a772",
+          "lastSyncedAt": "2026-12-15T17:01:07.341Z"
         }
       ]
     },
