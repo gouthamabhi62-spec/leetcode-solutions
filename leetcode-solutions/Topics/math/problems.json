@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:50:17.573Z",
+  "updatedAt": "2026-12-15T16:50:46.920Z",
   "problems": [
     {
       "frontendId": "89",
@@ -204,6 +204,26 @@
           "path": "leetcode-solutions/1323-maximum-69-number/1323-maximum-69-number.java",
           "sha": "4d93e8f56c902e112287ab4c2e865345f001350e",
           "lastSyncedAt": "2026-12-15T16:49:28.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1952",
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "problemName": "1952-three-divisors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-divisors/",
+      "folderPath": "leetcode-solutions/1952-three-divisors/",
+      "readmePath": "leetcode-solutions/1952-three-divisors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1952-three-divisors.java",
+          "path": "leetcode-solutions/1952-three-divisors/1952-three-divisors.java",
+          "sha": "95a16ac91eaeb7b5ed603056b5e7fa717c2a036a",
+          "lastSyncedAt": "2026-12-15T16:50:46.920Z"
         }
       ]
     },
