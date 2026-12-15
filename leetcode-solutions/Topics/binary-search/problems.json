@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:38:24.134Z",
+  "updatedAt": "2026-12-15T16:38:37.498Z",
   "problems": [
     {
       "frontendId": "744",
@@ -44,6 +44,26 @@
           "path": "leetcode-solutions/2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
           "sha": "d026694729d11043137369ea86936555205d56f3",
           "lastSyncedAt": "2026-12-15T16:38:24.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2824",
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "problemName": "2824-count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/",
+      "folderPath": "leetcode-solutions/2824-count-pairs-whose-sum-is-less-than-target/",
+      "readmePath": "leetcode-solutions/2824-count-pairs-whose-sum-is-less-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2824-count-pairs-whose-sum-is-less-than-target.java",
+          "path": "leetcode-solutions/2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.java",
+          "sha": "13c3bd3376336ed4c240cf805e02922884f0abd0",
+          "lastSyncedAt": "2026-12-15T16:38:37.498Z"
         }
       ]
     }
