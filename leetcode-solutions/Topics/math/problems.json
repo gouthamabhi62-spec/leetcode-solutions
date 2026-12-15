@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T16:47:17.126Z",
+  "updatedAt": "2026-12-15T16:48:10.868Z",
   "problems": [
     {
       "frontendId": "89",
@@ -204,6 +204,26 @@
           "path": "leetcode-solutions/3024-type-of-triangle/3024-type-of-triangle.java",
           "sha": "8aef67bd8bf7fe1a7159f4b8d32c3359c41d6cfa",
           "lastSyncedAt": "2026-12-15T16:37:56.516Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3870",
+      "title": "Count Commas in Range",
+      "slug": "count-commas-in-range",
+      "problemName": "3870-count-commas-in-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-commas-in-range/",
+      "folderPath": "leetcode-solutions/3870-count-commas-in-range/",
+      "readmePath": "leetcode-solutions/3870-count-commas-in-range/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3870-count-commas-in-range.java",
+          "path": "leetcode-solutions/3870-count-commas-in-range/3870-count-commas-in-range.java",
+          "sha": "4bca63d6e5d9b21971bf8d89157fbc75550e3ccb",
+          "lastSyncedAt": "2026-12-15T16:48:10.868Z"
         }
       ]
     }
