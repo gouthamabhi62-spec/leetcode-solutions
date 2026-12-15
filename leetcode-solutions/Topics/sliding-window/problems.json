@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-15T16:53:50.755Z",
+  "updatedAt": "2026-12-15T16:54:05.819Z",
   "problems": [
     {
       "frontendId": "1763",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
           "sha": "234bf25aa6c2aed7137393ac4ed185337346aae5",
           "lastSyncedAt": "2026-12-15T16:48:50.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2260",
+      "title": "Minimum Consecutive Cards to Pick Up",
+      "slug": "minimum-consecutive-cards-to-pick-up",
+      "problemName": "2260-minimum-consecutive-cards-to-pick-up",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-consecutive-cards-to-pick-up/",
+      "folderPath": "leetcode-solutions/2260-minimum-consecutive-cards-to-pick-up/",
+      "readmePath": "leetcode-solutions/2260-minimum-consecutive-cards-to-pick-up/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2260-minimum-consecutive-cards-to-pick-up.java",
+          "path": "leetcode-solutions/2260-minimum-consecutive-cards-to-pick-up/2260-minimum-consecutive-cards-to-pick-up.java",
+          "sha": "a3804c529c293098a1abd1ba4f3febeaa4b114cf",
+          "lastSyncedAt": "2026-12-15T16:54:05.819Z"
         }
       ]
     },
