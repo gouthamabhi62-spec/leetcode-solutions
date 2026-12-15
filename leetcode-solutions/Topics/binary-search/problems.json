@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:59:37.242Z",
+  "updatedAt": "2026-12-15T17:00:42.242Z",
   "problems": [
     {
       "frontendId": "209",
@@ -124,6 +124,26 @@
           "path": "leetcode-solutions/0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "3039866c32470e7a7a7d32c268f06dbaddce2985",
           "lastSyncedAt": "2026-12-15T16:37:24.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "problemName": "0875-koko-eating-bananas",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+      "folderPath": "leetcode-solutions/0875-koko-eating-bananas/",
+      "readmePath": "leetcode-solutions/0875-koko-eating-bananas/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0875-koko-eating-bananas.java",
+          "path": "leetcode-solutions/0875-koko-eating-bananas/0875-koko-eating-bananas.java",
+          "sha": "1148da6b3acb339d2f5e88f41b56ad1ece379840",
+          "lastSyncedAt": "2026-12-15T17:00:42.242Z"
         }
       ]
     },
