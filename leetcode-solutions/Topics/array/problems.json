@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:15:41.137Z",
+  "updatedAt": "2026-12-15T17:15:55.765Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1703,7 +1703,7 @@
           "filename": "2974-minimum-number-game.java",
           "path": "leetcode-solutions/2974-minimum-number-game/2974-minimum-number-game.java",
           "sha": "bbf6ff9eac43c67e6b8f93577db157eaeb5ab7aa",
-          "lastSyncedAt": "2026-12-15T16:39:53.510Z"
+          "lastSyncedAt": "2026-12-15T17:15:55.765Z"
         }
       ]
     },
