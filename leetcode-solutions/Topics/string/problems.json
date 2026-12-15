@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T16:41:17.891Z",
+  "updatedAt": "2026-12-15T16:41:33.615Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "leetcode-solutions/0541-reverse-string-ii/0541-reverse-string-ii.java",
           "sha": "58af6bf2837cf5b7cf04c7aa1dec55f97806a057",
           "lastSyncedAt": "2026-12-15T16:39:35.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "leetcode-solutions/0942-di-string-match/",
+      "readmePath": "leetcode-solutions/0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0942-di-string-match.java",
+          "path": "leetcode-solutions/0942-di-string-match/0942-di-string-match.java",
+          "sha": "8975741fe51512f1ed1febf2dceb877ebc5e58ba",
+          "lastSyncedAt": "2026-12-15T16:41:33.615Z"
         }
       ]
     },
