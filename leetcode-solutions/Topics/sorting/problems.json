@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T17:14:35.133Z",
+  "updatedAt": "2026-12-15T17:14:53.850Z",
   "problems": [
     {
       "frontendId": "88",
@@ -583,7 +583,7 @@
           "filename": "2563-count-the-number-of-fair-pairs.java",
           "path": "leetcode-solutions/2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
           "sha": "d026694729d11043137369ea86936555205d56f3",
-          "lastSyncedAt": "2026-12-15T16:38:24.134Z"
+          "lastSyncedAt": "2026-12-15T17:14:53.850Z"
         }
       ]
     },
