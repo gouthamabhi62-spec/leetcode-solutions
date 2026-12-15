@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:36:41.109Z",
+  "updatedAt": "2026-12-15T16:37:14.107Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0001-two-sum/0001-two-sum.cpp",
           "sha": "bbbe6ac9a145fd0144908068be122516874778d3",
           "lastSyncedAt": "2026-12-15T16:36:41.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1089",
+      "title": "Duplicate Zeros",
+      "slug": "duplicate-zeros",
+      "problemName": "1089-duplicate-zeros",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-zeros/",
+      "folderPath": "leetcode-solutions/1089-duplicate-zeros/",
+      "readmePath": "leetcode-solutions/1089-duplicate-zeros/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1089-duplicate-zeros.java",
+          "path": "leetcode-solutions/1089-duplicate-zeros/1089-duplicate-zeros.java",
+          "sha": "f3d3d524198b7bdca9f0475d287439f36b8c3196",
+          "lastSyncedAt": "2026-12-15T16:37:14.107Z"
         }
       ]
     }
