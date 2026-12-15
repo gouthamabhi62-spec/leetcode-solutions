@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:53:06.890Z",
+  "updatedAt": "2026-12-15T16:53:19.755Z",
   "problems": [
     {
       "frontendId": "1",
@@ -904,6 +904,26 @@
           "path": "leetcode-solutions/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
           "sha": "35be4854011cfb086027896f9593789698a9dd2b",
           "lastSyncedAt": "2026-12-15T16:53:06.890Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3411",
+      "title": "Maximum Subarray With Equal Products",
+      "slug": "maximum-subarray-with-equal-products",
+      "problemName": "3411-maximum-subarray-with-equal-products",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
+      "folderPath": "leetcode-solutions/3411-maximum-subarray-with-equal-products/",
+      "readmePath": "leetcode-solutions/3411-maximum-subarray-with-equal-products/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3411-maximum-subarray-with-equal-products.java",
+          "path": "leetcode-solutions/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
+          "sha": "68c95a78f65fa13db0aef41799fe32bb1714a931",
+          "lastSyncedAt": "2026-12-15T16:53:19.755Z"
         }
       ]
     },
