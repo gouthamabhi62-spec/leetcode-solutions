@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-15T17:07:36.773Z",
+  "updatedAt": "2026-12-15T17:16:41.341Z",
   "problems": [
     {
       "frontendId": "204",
@@ -83,7 +83,7 @@
           "filename": "2778-sum-of-squares-of-special-elements.java",
           "path": "leetcode-solutions/2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.java",
           "sha": "0cc15c2dd3e300c6fc501fbc4c035bd4e49a54d9",
-          "lastSyncedAt": "2026-12-15T16:41:07.061Z"
+          "lastSyncedAt": "2026-12-15T17:16:41.341Z"
         }
       ]
     },
