@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T16:37:24.967Z",
+  "updatedAt": "2026-12-15T16:38:24.134Z",
   "problems": [
     {
       "frontendId": "744",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java",
           "sha": "3039866c32470e7a7a7d32c268f06dbaddce2985",
           "lastSyncedAt": "2026-12-15T16:37:24.967Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2563",
+      "title": "Count the Number of Fair Pairs",
+      "slug": "count-the-number-of-fair-pairs",
+      "problemName": "2563-count-the-number-of-fair-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-number-of-fair-pairs/",
+      "folderPath": "leetcode-solutions/2563-count-the-number-of-fair-pairs/",
+      "readmePath": "leetcode-solutions/2563-count-the-number-of-fair-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2563-count-the-number-of-fair-pairs.java",
+          "path": "leetcode-solutions/2563-count-the-number-of-fair-pairs/2563-count-the-number-of-fair-pairs.java",
+          "sha": "d026694729d11043137369ea86936555205d56f3",
+          "lastSyncedAt": "2026-12-15T16:38:24.134Z"
         }
       ]
     }
