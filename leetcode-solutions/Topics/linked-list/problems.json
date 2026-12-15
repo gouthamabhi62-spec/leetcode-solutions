@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-15T17:07:03.156Z",
+  "updatedAt": "2026-12-15T17:08:29.848Z",
   "problems": [
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "leetcode-solutions/0021-merge-two-sorted-lists/",
+      "readmePath": "leetcode-solutions/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0021-merge-two-sorted-lists.cpp",
+          "path": "leetcode-solutions/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.cpp",
+          "sha": "ac9b6b0a5c97811875165224c9619506cbcacc99",
+          "lastSyncedAt": "2026-12-15T17:08:29.848Z"
+        }
+      ]
+    },
     {
       "frontendId": "83",
       "title": "Remove Duplicates from Sorted List",
