@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T16:57:36.776Z",
+  "updatedAt": "2026-12-15T16:58:15.198Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "leetcode-solutions/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "a11b9b3a8457577339f7bfd6a8fa762a4c45a63d",
           "lastSyncedAt": "2026-12-15T16:41:17.891Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "leetcode-solutions/0027-remove-element/",
+      "readmePath": "leetcode-solutions/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0027-remove-element.java",
+          "path": "leetcode-solutions/0027-remove-element/0027-remove-element.java",
+          "sha": "12180c892b79361466b3fedd9f97f3239e1db37c",
+          "lastSyncedAt": "2026-12-15T16:58:15.198Z"
         }
       ]
     },
