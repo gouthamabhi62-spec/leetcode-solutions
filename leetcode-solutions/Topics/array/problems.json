@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:16:06.871Z",
+  "updatedAt": "2026-12-15T17:16:14.975Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "0300-longest-increasing-subsequence.java",
           "path": "leetcode-solutions/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
           "sha": "e4fa239dfbac110f5c98f6373c5ad2519f444563",
-          "lastSyncedAt": "2026-12-15T16:40:25.121Z"
+          "lastSyncedAt": "2026-12-15T17:16:14.975Z"
         }
       ]
     },
