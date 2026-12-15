@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T17:20:33.060Z",
+  "updatedAt": "2026-12-15T17:20:38.688Z",
   "problems": [
     {
       "frontendId": "88",
@@ -503,7 +503,7 @@
           "filename": "1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
           "path": "leetcode-solutions/1984-minimum-difference-between-highest-and-lowest-of-k-scores/1984-minimum-difference-between-highest-and-lowest-of-k-scores.java",
           "sha": "234bf25aa6c2aed7137393ac4ed185337346aae5",
-          "lastSyncedAt": "2026-12-15T16:48:50.182Z"
+          "lastSyncedAt": "2026-12-15T17:20:38.688Z"
         }
       ]
     },
