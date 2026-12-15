@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:58:41.790Z",
+  "updatedAt": "2026-12-15T16:58:52.290Z",
   "problems": [
     {
       "frontendId": "1",
@@ -804,6 +804,26 @@
           "path": "leetcode-solutions/2078-two-furthest-houses-with-different-colors/2078-two-furthest-houses-with-different-colors.java",
           "sha": "711787feb71d56933215886a02f5faae89bd46cf",
           "lastSyncedAt": "2026-12-15T16:47:46.771Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2089",
+      "title": "Find Target Indices After Sorting Array",
+      "slug": "find-target-indices-after-sorting-array",
+      "problemName": "2089-find-target-indices-after-sorting-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-target-indices-after-sorting-array/",
+      "folderPath": "leetcode-solutions/2089-find-target-indices-after-sorting-array/",
+      "readmePath": "leetcode-solutions/2089-find-target-indices-after-sorting-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2089-find-target-indices-after-sorting-array.java",
+          "path": "leetcode-solutions/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
+          "sha": "f59005f188e2a226caf03b7033a35d2f5ca3008d",
+          "lastSyncedAt": "2026-12-15T16:58:52.290Z"
         }
       ]
     },
