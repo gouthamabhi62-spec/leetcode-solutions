@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T16:37:56.516Z",
+  "updatedAt": "2026-12-15T16:38:14.263Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "leetcode-solutions/3024-type-of-triangle/3024-type-of-triangle.java",
           "sha": "8aef67bd8bf7fe1a7159f4b8d32c3359c41d6cfa",
           "lastSyncedAt": "2026-12-15T16:37:56.516Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3046",
+      "title": "Split the Array",
+      "slug": "split-the-array",
+      "problemName": "3046-split-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-the-array/",
+      "folderPath": "leetcode-solutions/3046-split-the-array/",
+      "readmePath": "leetcode-solutions/3046-split-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3046-split-the-array.java",
+          "path": "leetcode-solutions/3046-split-the-array/3046-split-the-array.java",
+          "sha": "74d919416003d1769c1b86abcf9d3e7f7a2baebd",
+          "lastSyncedAt": "2026-12-15T16:38:14.263Z"
         }
       ]
     },
