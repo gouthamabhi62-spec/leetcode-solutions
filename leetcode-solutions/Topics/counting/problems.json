@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-15T17:11:39.841Z",
+  "updatedAt": "2026-12-15T17:14:26.601Z",
   "problems": [
     {
       "frontendId": "169",
@@ -163,7 +163,7 @@
           "filename": "3005-count-elements-with-maximum-frequency.java",
           "path": "leetcode-solutions/3005-count-elements-with-maximum-frequency/3005-count-elements-with-maximum-frequency.java",
           "sha": "b2984cadf5a11ba91dcf273049647802a7ae5d9b",
-          "lastSyncedAt": "2026-12-15T16:37:42.389Z"
+          "lastSyncedAt": "2026-12-15T17:14:26.601Z"
         }
       ]
     },
