@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:21:24.675Z",
+  "updatedAt": "2026-12-25T16:58:16.157Z",
   "problems": [
     {
       "frontendId": "1",
@@ -464,6 +464,14 @@
           "path": "leetcode-solutions/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "3acca9f7d1ce0e161b73324d3684563c623e876b",
           "lastSyncedAt": "2026-12-15T17:02:29.733Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.java",
+          "path": "leetcode-solutions/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+          "sha": "ff6f6df63840afe84a29d54eedc34e312cc2c380",
+          "lastSyncedAt": "2026-12-25T16:58:16.157Z"
         }
       ]
     },
